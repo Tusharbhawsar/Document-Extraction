@@ -1,0 +1,54 @@
+MANTIS
+SKU	 	CARTON
+SIZE	PACK SIZE	COTTON
+TYPE	FABRIC COMPOSITION	FABRIC TYPE	FABRIC
+WEIGHT	ORDER
+QUANTITY	NO OF CARTONS	PRICE	AMOUNT
+BZ57 WH/BGP 0-3	Bab	Dips T White/Bubble Gum Pink 0-3	100	10	Or anic	100% Organic Cotton	Interlock	sm	800	8	2.80	2,240.00
+BZ57 WH/BGP 3-6	Bab	Di s T White/Bubble Gum Pink 3-6	100	10	Or anic	100% Organic Cotton	Interlock	1,000	10	2.80	2,800.00
+BZ57 WH/BGP 6-12	Bab	Di s T White/Bubble Gum Pink 6-12	100	10	Or anic	100% Or anic Cotton	Interlock	200gsm	1,200	12	2.80	3,360.00
+BZ57 WH/BGP 12-18	Bab	Di s T White/Bubble Gum Pink 12-18	100	10	Organic	100% Or anic Cotton	Interlock	200gsm	1,200	12	2.80	3,360.00
+BZ57 WH/BGP 18-24	Bab	Di s T White/Bubble Gum Pink 18-24	100	10	Or anic	100% Organic Cotton	Interlock	sm	1,000	10	2.80	2,800.00
+BZ57 WH/BGP 2 3	Bab	Di s T White/Bubble Gum Pink 2-3	100	10	Organic	100% Organic Cotton	Interlock	200gsm	800	8	2.80	2,240.00
+BZ57 WH/SB 0-3	Bab	Dips T White/Surf Blue 0-3	100	10	Organic	100% Organic Cotton	Interlock	200gsm	800	8	2.80	2,240.00
+BZ57 WH/SB 3-6	Bab	Dips T White/Surf Blue 3-6	100	10	Organic	100% Organic Cotton	Interlock	200gsm	1,000	10	2.80	2,800.00
+BZ57 WH/SB 6-12	Bab	Dips T White/Surf Blue 6-12	100	10	Or anic	100% Organic Cotton	Interlock	200gsm	1,200	12	2.80	3,360.00
+BZ57 WH/SB 12-18	Bab	Di S T White/Surf Blue 12-18	100	10	Or anic	100% Or anic Cotton	Interlock	200gsm	1,200	12	2.80	3,360.00
+BZ57 WH/SB 18-24	Bab	Di s T White/Surf Blue 18-24	100	10 	Organic	100% Organic Cotton	Interlock	200gsm	1,000	10	2.80	2,800.00
+BZ57 WH/SB 2-3	Bab	Di s T White/Surf Blue 2-3	100	10	Organic	100% Organic Cotton	Interlock	200gsm	800	8	2.80	2,240.00
+BZ58 WH/BGP 3 6	Bab	Dips Bod suit White/Bubble Gum Pink 3-6	100	10	Or anic	100% Or anic Cotton	Interlock	200gsm	800	8	2.99	2,392.00
+BZ58 WH/BGP 6-12	Bab	Dips Bodysuit White/Bubble Gum Pink 6-12	100	10	Or anic	100% Organic Cotton	Interlock	200gsm	1,000	10	2.99	2,990.00
+BZ58 WH/BGP 12-18	Bab	Di s Bod suit White/Bubble Gum Pink 12-18	100	10	Or anic	100% Organic Cotton	Interlock	200gsm	1,000	10	2.99	2,990.00
+BZ58 WH/BGP 18-24	Bab	Di s Bodysuit White/Bubble Gum Pink 18-24	100	10	Organic	100% Organic Cotton	Interlock	sm	800	8	2.99	2,392.00
+WORLD
+PURCHASE ORDER:	01MF250719
+Date:	25 July 2019					
+Buyer:	MANTIS WORLD LTD	Agent:	Market-Fit Zone 2 Ltd	Factory:	Interstoff Apparels Ltd	Delivery Address:	Lemonpath Ltd
+4 Foscote Mews	North Tower (10th floor)		Chanora, Kailakoir		Unit 2 Wanlip Road
+London	Plot # 107, Sector # 07		Gazipur - 1753		Syston
+W9 2HH	Uttara		Bangladesh		Leicester
+United Kingdom	Dhaka-1230			LEI IPD
+Tel: +44 20 7224 8991
+PACKING - All boxes to be packed solid style, colour, size. Full pack and carton quantities only.
+Packed single fold in polybag. All polybags and cartons with supplied bar code stickers attached.
+Cartons to be pre-printed with Mantis World logo and sealed with branded tape.
+Pack quantity: 10 pieces per bag for all styles. Only one style, colour and size per bag.
+SHIPMENT. No shipments to be made without prior written authorisation by Mantis World Ltd after seeing production samples.
+Ex Factory Dates:	15 November 2019			
+Cotton Grown in: India
+Traceability Map: Please provide origin of Organic Cotton.
+SKU	 	CARTON
+SIZE	PACK SIZE	COTTON
+TYPE	FABRIC COMPOSITION	FABRIC TYPE	FABRIC
+WEIGHT	ORDER
+QUANTITY	NO OF
+CARTONS	PRICE	AMOUNT
+BZ58_WH/SB_3-6	Baby Dips Bodysuit White/Surf Blue 3-6	100	10	Organic	100% Organic Cotton	Interlock	200gsm	800	8	2.99	$ 2,392.00
+BZ58 WH/SB_6-12	Bab Dips Bod suit White/Surf Blue 6-12	100	10	Or anic	100% Or anic Cotton	Interlock	200 sm	1,000	10	2.99	$ 2,990.00
+BZ58 WH/SB 12-18	Bab Dips Bodysuit White/Surf Blue 12-18	100	10	Or anic	100% Organic Cotton	Interlock	200 sm	1,000	10	2.99	$ 2,990.00
+BZ58 WH/SB 18-24	Bab Dips Bod suit White/Surf Blue 18-24	100	10	Organic	100% Or anic Cotton	Interlock	200gsm	800	8	2.99	$ 2,392.00
+	19,200	192	$ 55,128.00
+ 
+MANTIS WORLD
+4 Foscote Mews W9 2HH London
+United Kingdom www.mantisworld.com

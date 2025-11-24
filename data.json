@@ -1,0 +1,268 @@
+{
+    "result": {
+        "success": true,
+        "message": "records fetched successfully",
+        "error": {
+            "message": "",
+            "code": null
+        },
+        "data": [
+            {
+                "guid": "0578e68033742dc1",
+                "inputs": [],
+                "component_template_id": "689db559fca2803f",
+                "level": 4,
+                "child_relationship_matrix": [],
+                "componenttemplate": {
+                    "id": 89,
+                    "guid": "689db559fca2803f",
+                    "name": "Nylon 6 Granulate",
+                    "componentType": {
+                        "id": 17,
+                        "name": "Granulate"
+                    },
+                    "allowedComponentTypes": [
+                        {
+                            "id": 6599,
+                            "isMandatory": true
+                        }
+                    ],
+                    "rawMaterials": [
+                        {
+                            "raw_material_id": 22,
+                            "name": "Nylon 6"
+                        }
+                    ],
+                    "relation_type": "PERCENTAGE",
+                    "globalSupplierMix": "2ff3047839af5105"
+                }
+            },
+            {
+                "guid": "0d4b5190bec49ab5",
+                "inputs": [
+                    "d34325f1916ea275"
+                ],
+                "component_template_id": "63b008a68cd95c52",
+                "level": 1,
+                "child_relationship_matrix": [
+                    {
+                        "quantity": 0,
+                        "input_guid": "d34325f1916ea275",
+                        "relation_type": "PERCENTAGE",
+                        "relation_weight_value": 100
+                    }
+                ],
+                "componenttemplate": {
+                    "id": 495,
+                    "guid": "63b008a68cd95c52",
+                    "name": "Nylon 6 - Elastane/spandex/lycra Fabric",
+                    "componentType": {
+                        "id": 6,
+                        "name": "Fabric"
+                    },
+                    "allowedComponentTypes": [
+                        {
+                            "id": 3342,
+                            "isMandatory": true
+                        },
+                        {
+                            "id": 3342,
+                            "isMandatory": true
+                        }
+                    ],
+                    "rawMaterials": [
+                        {
+                            "raw_material_id": 5,
+                            "name": "Spandex"
+                        },
+                        {
+                            "raw_material_id": 22,
+                            "name": "Nylon 6"
+                        }
+                    ],
+                    "relation_type": "PERCENTAGE",
+                    "globalSupplierMix": "0c2b50b5b6bee9ac"
+                }
+            },
+            {
+                "guid": "23a90e8e9fdca214",
+                "inputs": [],
+                "component_template_id": "183a0d18086e8894",
+                "level": 4,
+                "child_relationship_matrix": [],
+                "componenttemplate": {
+                    "id": 1002,
+                    "guid": "183a0d18086e8894",
+                    "name": "Polyurethane Foam ",
+                    "componentType": {
+                        "id": 25,
+                        "name": "Foam"
+                    },
+                    "allowedComponentTypes": [
+                        {
+                            "id": 6625,
+                            "isMandatory": true
+                        }
+                    ],
+                    "rawMaterials": [
+                        {
+                            "raw_material_id": 48,
+                            "name": "Polyurethane"
+                        }
+                    ],
+                    "relation_type": "PERCENTAGE",
+                    "globalSupplierMix": "ade24753837ee2f7"
+                }
+            },
+            {
+                "guid": "4c50257640b8b4d6",
+                "inputs": [
+                    "23a90e8e9fdca214"
+                ],
+                "component_template_id": "53f2225b8f5b671f",
+                "level": 3,
+                "child_relationship_matrix": [
+                    {
+                        "quantity": 0,
+                        "input_guid": "23a90e8e9fdca214",
+                        "relation_type": "PERCENTAGE",
+                        "relation_weight_value": 100
+                    }
+                ],
+                "componenttemplate": {
+                    "id": 74,
+                    "guid": "53f2225b8f5b671f",
+                    "name": "Spandex Staple Fibre",
+                    "componentType": {
+                        "id": 5,
+                        "name": "Yarn"
+                    },
+                    "allowedComponentTypes": [
+                        {
+                            "id": 4570,
+                            "isMandatory": true
+                        }
+                    ],
+                    "rawMaterials": [
+                        {
+                            "raw_material_id": 5,
+                            "name": "Spandex"
+                        }
+                    ],
+                    "relation_type": "PERCENTAGE",
+                    "globalSupplierMix": "a9483ef133e72670"
+                }
+            },
+            {
+                "guid": "6564203adee2e673",
+                "inputs": [
+                    "0578e68033742dc1"
+                ],
+                "component_template_id": "49ce2c1bf2749063",
+                "level": 3,
+                "child_relationship_matrix": [
+                    {
+                        "quantity": 0,
+                        "input_guid": "0578e68033742dc1",
+                        "relation_type": "PERCENTAGE",
+                        "relation_weight_value": 100
+                    }
+                ],
+                "componenttemplate": {
+                    "id": 110,
+                    "guid": "49ce2c1bf2749063",
+                    "name": "Nylon 6 Staple Fiber",
+                    "componentType": {
+                        "id": 4,
+                        "name": "Fiber"
+                    },
+                    "allowedComponentTypes": [
+                        {
+                            "id": 3745,
+                            "isMandatory": true
+                        }
+                    ],
+                    "rawMaterials": [
+                        {
+                            "raw_material_id": 22,
+                            "name": "Nylon 6"
+                        }
+                    ],
+                    "relation_type": "PERCENTAGE",
+                    "globalSupplierMix": "d1814140dc4f62be"
+                }
+            },
+            {
+                "guid": "d34325f1916ea275",
+                "inputs": [
+                    "6564203adee2e673",
+                    "4c50257640b8b4d6"
+                ],
+                "component_template_id": "afd6305cbe3ffb78",
+                "level": 2,
+                "child_relationship_matrix": [
+                    {
+                        "quantity": 0,
+                        "input_guid": "6564203adee2e673",
+                        "relation_type": "PERCENTAGE",
+                        "relation_weight_value": 100
+                    },
+                    {
+                        "quantity": 0,
+                        "input_guid": "4c50257640b8b4d6",
+                        "relation_type": "PERCENTAGE",
+                        "relation_weight_value": 100
+                    }
+                ],
+                "componenttemplate": {
+                    "id": 1092,
+                    "guid": "afd6305cbe3ffb78",
+                    "name": "Polyamide - Elastane/Spandex Yarn",
+                    "componentType": {
+                        "id": 5,
+                        "name": "Yarn"
+                    },
+                    "allowedComponentTypes": [
+                        {
+                            "id": 4470,
+                            "isMandatory": true
+                        },
+                        {
+                            "id": 4471,
+                            "isMandatory": true
+                        },
+                        {
+                            "id": 4470,
+                            "isMandatory": true
+                        },
+                        {
+                            "id": 4471,
+                            "isMandatory": true
+                        }
+                    ],
+                    "rawMaterials": [
+                        {
+                            "raw_material_id": 5,
+                            "name": "Spandex"
+                        },
+                        {
+                            "raw_material_id": 5,
+                            "name": "Spandex"
+                        },
+                        {
+                            "raw_material_id": 22,
+                            "name": "Nylon 6"
+                        },
+                        {
+                            "raw_material_id": 22,
+                            "name": "Nylon 6"
+                        }
+                    ],
+                    "relation_type": "PERCENTAGE",
+                    "globalSupplierMix": "6b9abd550ed79bbb"
+                }
+            }
+        ]
+    },
+    "message": "Details fetched successfully"
+}

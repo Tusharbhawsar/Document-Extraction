@@ -1,0 +1,2906 @@
+        {
+            "component_data": {
+                "component_index": 4,
+                "component_code": "160002",
+                "component_name": "Zipper puller, leather",
+                "component_type": "Arvind",
+                "component_composition": "100% Leather",
+                "component_supplier": "Arvind",
+                "component_weight": 0.002,
+                "component_weight_unit": "kg(s)",
+                "is_primary": false,
+                "componentTemplate_guid": null,
+                "componentTemplate_id": "35dee3f7a5c68903",
+                "templateChainNode_guid": "e6d5af6f-5722-41a5-ad65-b0dc05a68abd",
+                "component_template_id": "689db559fca2803f",
+                "component_id": "d9dd8f71-05d9-46bc-9cbd-3fb0b8c2ab92"
+            },
+            "tree1": {
+                "component_template_id": "689db559fca2803f",
+                "extracted_guid": "689db559fca2803f",
+                "component_id": "d9dd8f71-05d9-46bc-9cbd-3fb0b8c2ab92",
+                "process_id": "61f0efb068c8ad1b",
+                "process_technologies": [
+                    "Granulate production - Nylon 6"
+                ],
+                "api_response": {
+                    "result": {
+                        "id": 65,
+                        "is_default": false,
+                        "is_optional": false,
+                        "breakdown_sequence_number": null,
+                        "child_type": "stage",
+                        "created_by": null,
+                        "updated_by": null,
+                        "created_at": "1685785472239",
+                        "updated_at": "1685785472239",
+                        "children": [
+                            {
+                                "id": 66,
+                                "is_default": true,
+                                "is_optional": false,
+                                "breakdown_sequence_number": null,
+                                "child_type": "technology",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1685785520822",
+                                "updated_at": "1685785520822",
+                                "child_technology": {
+                                    "updated_by": null,
+                                    "created_by": null,
+                                    "created_at": "1685785410310",
+                                    "updated_at": "1685785410310",
+                                    "id": 74,
+                                    "guid": "5abb5ea141b68073",
+                                    "name": "Granulate production - Nylon 6",
+                                    "description": "Process technology for Nylon 6 Production",
+                                    "is_foreground": true,
+                                    "component_type_id": null,
+                                    "is_single": null,
+                                    "type": "AGGREGATE",
+                                    "componentType": {
+                                        "id": 17,
+                                        "name": "Granulate",
+                                        "description": "Granulates for various type of synthetic materials",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685230103882",
+                                        "updated_at": "1685230103882",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "industries": [
+                                        {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        }
+                                    ]
+                                },
+                                "child_stage": null,
+                                "children": [],
+                                "process_technology_sequence_number": 1
+                            }
+                        ],
+                        "child_stage": {
+                            "id": 56,
+                            "guid": "61f0efb068c8ad1b",
+                            "standardized_name": "Granulate production - Nylon 6",
+                            "specific_name": "Granulate production - Nylon 6",
+                            "description": "Process Stage Template for Granulate production - Nylon 6",
+                            "icon": "",
+                            "output": "Granulate",
+                            "component_type": {
+                                "id": 17,
+                                "name": "Granulate",
+                                "description": "Granulates for various type of synthetic materials",
+                                "category": "primary",
+                                "has_sub_types": false,
+                                "tag": "",
+                                "value": "",
+                                "type": "RAW_MATERIAL_SPECIFIC",
+                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "created_at": "1685230103882",
+                                "updated_at": "1685230103882",
+                                "industry_id": {
+                                    "id": 1,
+                                    "name": "Textile & Footwear",
+                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                    "created_at": "1685204488",
+                                    "updated_at": "1710407794997"
+                                },
+                                "sub_types": []
+                            },
+                            "is_root_node": true,
+                            "is_aggregate": true,
+                            "updated_by": null,
+                            "created_at": "1685785472236",
+                            "updated_at": "1685785472236"
+                        }
+                    }
+                },
+                "request_url": "https://new-lca-service-dev.greenstory.ca/api/v1/process-stage-template/61f0efb068c8ad1b",
+                "status_code": 200,
+                "level": null,
+                "componenttemplate": null
+            },
+            "tree2": {
+                "component_template_id": "53f2225b8f5b671f",
+                "extracted_guid": "53f2225b8f5b671f",
+                "component_id": "4fefe07b-37d4-4650-a38f-ffb360d167c9",
+                "process_id": "95ca5ce4cfbd210b",
+                "process_technologies": [
+                    "Yarn production (Spandex)"
+                ],
+                "api_response": {
+                    "result": {
+                        "id": 300,
+                        "is_default": false,
+                        "is_optional": false,
+                        "breakdown_sequence_number": null,
+                        "child_type": "stage",
+                        "created_by": null,
+                        "updated_by": null,
+                        "created_at": "1686071589169",
+                        "updated_at": "1686071589169",
+                        "children": [
+                            {
+                                "id": 1218,
+                                "is_default": true,
+                                "is_optional": false,
+                                "breakdown_sequence_number": 1,
+                                "child_type": "technology",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1695144751576",
+                                "updated_at": "1695144751576",
+                                "child_technology": {
+                                    "updated_by": null,
+                                    "created_by": null,
+                                    "created_at": "1686071762155",
+                                    "updated_at": "1686071762155",
+                                    "id": 156,
+                                    "guid": "b46d777605d19dd3",
+                                    "name": "Yarn production (Spandex)",
+                                    "description": "This involves production of spandex yarn",
+                                    "is_foreground": true,
+                                    "component_type_id": null,
+                                    "is_single": null,
+                                    "type": "SINGLE",
+                                    "componentType": {
+                                        "id": 5,
+                                        "name": "Yarn",
+                                        "description": "Yarn from fibre",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229241397",
+                                        "updated_at": "1685229241397",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "industries": [
+                                        {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        }
+                                    ]
+                                },
+                                "child_stage": null,
+                                "children": [],
+                                "process_technology_sequence_number": 1
+                            }
+                        ],
+                        "child_stage": {
+                            "id": 115,
+                            "guid": "95ca5ce4cfbd210b",
+                            "standardized_name": "Yarn production (Spandex)",
+                            "specific_name": "Yarn production (Spandex)",
+                            "description": "Yarn production for spandex/elastane updated",
+                            "icon": "",
+                            "output": "Spandex yarn",
+                            "component_type": {
+                                "id": 5,
+                                "name": "Yarn",
+                                "description": "Yarn from fibre",
+                                "category": "primary",
+                                "has_sub_types": false,
+                                "tag": "",
+                                "value": "",
+                                "type": "RAW_MATERIAL_SPECIFIC",
+                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "created_at": "1685229241397",
+                                "updated_at": "1685229241397",
+                                "industry_id": {
+                                    "id": 1,
+                                    "name": "Textile & Footwear",
+                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                    "created_at": "1685204488",
+                                    "updated_at": "1710407794997"
+                                },
+                                "sub_types": []
+                            },
+                            "is_root_node": true,
+                            "is_aggregate": false,
+                            "updated_by": null,
+                            "created_at": "1686071589166",
+                            "updated_at": "1686071589166"
+                        }
+                    }
+                },
+                "request_url": "https://new-lca-service-dev.greenstory.ca/api/v1/process-stage-template/95ca5ce4cfbd210b",
+                "status_code": 200,
+                "level": null,
+                "componenttemplate": null
+            },
+            "tree3": {
+                "component_template_id": "35dee3f7a5c68903",
+                "extracted_guid": "35dee3f7a5c68903",
+                "component_id": "e6d5af6f-5722-41a5-ad65-b0dc05a68abd",
+                "process_id": "56b05329d24e89c4",
+                "process_technologies": [
+                    "Fabric Cutting",
+                    "Compacting",
+                    "Softener Finishing - Weaving",
+                    "Softener Finishing for knitting",
+                    "Puffy printing",
+                    "Polyester Cotton Knit Fabric White only",
+                    "Digital printing",
+                    "Rotary Printing - Reactive Paste",
+                    "Flat Screen Printing - Reactive Paste",
+                    "Rotary Printing - Pigment Paste",
+                    "Flat Screen Printing - Pigment Paste",
+                    "PET_Knit_Disperse dyeing_Dark shade",
+                    "PET_Knit_Disperse dyeing_Medium shade",
+                    "Fabric Dyeing - Nylon (Woven)",
+                    "Fabric Dyeing - Polyester (Woven)",
+                    "PET_Knit_Disperse dyeing_Light shade",
+                    "textile production, non-woven, spunbond",
+                    "Weaving of Synthetic Fiber",
+                    "Rapier Weaving",
+                    "Airjet weaving",
+                    "Warp Knitting",
+                    "Flat Knitting",
+                    "Circular Knitting"
+                ],
+                "api_response": {
+                    "result": {
+                        "id": 111,
+                        "is_default": false,
+                        "is_optional": false,
+                        "breakdown_sequence_number": 1,
+                        "child_type": "stage",
+                        "created_by": null,
+                        "updated_by": null,
+                        "created_at": "1685820442010",
+                        "updated_at": "1685820442010",
+                        "children": [
+                            {
+                                "id": 1956,
+                                "is_default": true,
+                                "is_optional": false,
+                                "breakdown_sequence_number": 1,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1705051400142",
+                                "updated_at": "1705051400142",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 240,
+                                    "guid": "dbc5f9b9e771282e",
+                                    "standardized_name": "Fabric manufacturing",
+                                    "specific_name": "Fabric manufacturing",
+                                    "description": "Component template for Fabric manufacturing",
+                                    "icon": "",
+                                    "output": "Fabric",
+                                    "component_type": {
+                                        "id": 6,
+                                        "name": "Fabric",
+                                        "description": "Fabric",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229265785",
+                                        "updated_at": "1685229265785",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": false,
+                                    "is_aggregate": true,
+                                    "updated_by": null,
+                                    "created_at": "1694507459844",
+                                    "updated_at": "1694507459844"
+                                },
+                                "children": [
+                                    {
+                                        "id": 2047,
+                                        "is_default": true,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": null,
+                                        "child_type": "stage",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1705382110280",
+                                        "updated_at": "1705382110280",
+                                        "child_technology": null,
+                                        "child_stage": {
+                                            "id": 74,
+                                            "guid": "5861922b6e71d88a",
+                                            "standardized_name": "Knitting Process",
+                                            "specific_name": "Knitting Process",
+                                            "description": "Component Template for Knitting Process",
+                                            "icon": "",
+                                            "output": "Fabric",
+                                            "component_type": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "is_root_node": true,
+                                            "is_aggregate": true,
+                                            "updated_by": null,
+                                            "created_at": "1685819052677",
+                                            "updated_at": "1685819052677"
+                                        },
+                                        "children": [
+                                            {
+                                                "id": 2056,
+                                                "is_default": true,
+                                                "is_optional": null,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1705382110454",
+                                                "updated_at": "1705382110454",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1685826193191",
+                                                    "updated_at": "1685826193191",
+                                                    "id": 92,
+                                                    "guid": "65570b7826af3171",
+                                                    "name": "Circular Knitting",
+                                                    "description": "Circular Knitting is one of the Knitting techniques to manufacture the Knitted fabrics.",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 1
+                                            },
+                                            {
+                                                "id": 2058,
+                                                "is_default": false,
+                                                "is_optional": null,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1705382110522",
+                                                "updated_at": "1705382110522",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1685970204892",
+                                                    "updated_at": "1685970204892",
+                                                    "id": 137,
+                                                    "guid": "b63fc9ffd9fb8388",
+                                                    "name": "Flat Knitting",
+                                                    "description": "Flat Knitting is one of the Knitting techniques to manufacture the Knitted fabrics.",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 2
+                                            },
+                                            {
+                                                "id": 2057,
+                                                "is_default": false,
+                                                "is_optional": null,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1705382110458",
+                                                "updated_at": "1705382110458",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1685826232560",
+                                                    "updated_at": "1685826232560",
+                                                    "id": 93,
+                                                    "guid": "06e4ca8772e2dc14",
+                                                    "name": "Warp Knitting",
+                                                    "description": "Warp Knitting is one of the Knitting techniques to manufacture Knitted fabrics.",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 3
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 1958,
+                                        "is_default": false,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 2,
+                                        "child_type": "stage",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1705051400272",
+                                        "updated_at": "1705051400272",
+                                        "child_technology": null,
+                                        "child_stage": {
+                                            "id": 75,
+                                            "guid": "f3225d3eae99a3b8",
+                                            "standardized_name": "Weaving Process",
+                                            "specific_name": "Weaving Process",
+                                            "description": "Component Template for Weaving Process",
+                                            "icon": "",
+                                            "output": "Fabric",
+                                            "component_type": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "is_root_node": true,
+                                            "is_aggregate": true,
+                                            "updated_by": null,
+                                            "created_at": "1685819086412",
+                                            "updated_at": "1685819086412"
+                                        },
+                                        "children": [
+                                            {
+                                                "id": 1963,
+                                                "is_default": true,
+                                                "is_optional": false,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1705051400317",
+                                                "updated_at": "1705051400317",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1685826290206",
+                                                    "updated_at": "1685826290206",
+                                                    "id": 95,
+                                                    "guid": "3673a64513145fdc",
+                                                    "name": "Airjet weaving",
+                                                    "description": "Process Technology for Weaving",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 4
+                                            },
+                                            {
+                                                "id": 1962,
+                                                "is_default": false,
+                                                "is_optional": null,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1705051400314",
+                                                "updated_at": "1705051400314",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1685970497005",
+                                                    "updated_at": "1685970497005",
+                                                    "id": 141,
+                                                    "guid": "f780e6cb87943e34",
+                                                    "name": "Rapier Weaving",
+                                                    "description": "Rapier Weaving is one of the weaving techniques to manufacture the woven fabrics. \n",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 5
+                                            },
+                                            {
+                                                "id": 5022,
+                                                "is_default": null,
+                                                "is_optional": false,
+                                                "breakdown_sequence_number": 2,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1735041851550",
+                                                "updated_at": "1735041851550",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1734602102856",
+                                                    "updated_at": "1734602102856",
+                                                    "id": 937,
+                                                    "guid": "b34115f464a08835",
+                                                    "name": "Weaving of Synthetic Fiber",
+                                                    "description": "Weaving of Synthetic Fiber",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 6
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 5432,
+                                        "is_default": false,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": null,
+                                        "child_type": "stage",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1737369592340",
+                                        "updated_at": "1737369592340",
+                                        "child_technology": null,
+                                        "child_stage": {
+                                            "id": 742,
+                                            "guid": "5fa618e5ca703ac7",
+                                            "standardized_name": "Textile production, non-woven spunbound",
+                                            "specific_name": "Textile production, non-woven spunbound",
+                                            "description": "Textile production, non-woven spunbound",
+                                            "icon": "",
+                                            "output": "Fabric",
+                                            "component_type": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "is_root_node": false,
+                                            "is_aggregate": true,
+                                            "updated_by": null,
+                                            "created_at": "1737369432739",
+                                            "updated_at": "1737369432739"
+                                        },
+                                        "children": [
+                                            {
+                                                "id": 5441,
+                                                "is_default": true,
+                                                "is_optional": false,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1737369592619",
+                                                "updated_at": "1737369592619",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1737368554737",
+                                                    "updated_at": "1737368554737",
+                                                    "id": 1009,
+                                                    "guid": "75bfae73e5a7e6bc",
+                                                    "name": "textile production, non-woven, spunbond",
+                                                    "description": "This dataset represents the production of nonwoven textile from granulates.",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 7
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1191,
+                                "is_default": false,
+                                "is_optional": true,
+                                "breakdown_sequence_number": 2,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1695143137869",
+                                "updated_at": "1695143137869",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 85,
+                                    "guid": "a3ee8df04e79b298",
+                                    "standardized_name": "Coloration - Synthetic Fibers",
+                                    "specific_name": "Coloration - Synthetic Fibers",
+                                    "description": "Process Stage Template for Coloration - Synthetic Fibers",
+                                    "icon": "",
+                                    "output": "Fabric",
+                                    "component_type": {
+                                        "id": 6,
+                                        "name": "Fabric",
+                                        "description": "Fabric",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229265785",
+                                        "updated_at": "1685229265785",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": false,
+                                    "is_aggregate": true,
+                                    "updated_by": null,
+                                    "created_at": "1685829656557",
+                                    "updated_at": "1685829656557"
+                                },
+                                "children": [
+                                    {
+                                        "id": 4148,
+                                        "is_default": true,
+                                        "is_optional": false,
+                                        "breakdown_sequence_number": 1,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1716812148122",
+                                        "updated_at": "1716812148122",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1716809649089",
+                                            "updated_at": "1716809649089",
+                                            "id": 625,
+                                            "guid": "ab9b34864f92016f",
+                                            "name": "PET_Knit_Disperse dyeing_Light shade",
+                                            "description": "PET_Knit_Disperse dyeing_Light shade",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 8
+                                    },
+                                    {
+                                        "id": 4449,
+                                        "is_default": false,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 5,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1721382381550",
+                                        "updated_at": "1721382381550",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1721381796875",
+                                            "updated_at": "1721381796875",
+                                            "id": 649,
+                                            "guid": "3a248406e23d913b",
+                                            "name": "Fabric Dyeing - Polyester (Woven)",
+                                            "description": "Fabric Dyeing - Polyester (Woven)",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 9
+                                    },
+                                    {
+                                        "id": 4441,
+                                        "is_default": false,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 4,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1721368603819",
+                                        "updated_at": "1721368603819",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1721367672838",
+                                            "updated_at": "1721367672838",
+                                            "id": 647,
+                                            "guid": "5d02aadeeb5f85fb",
+                                            "name": "Fabric Dyeing - Nylon (Woven)",
+                                            "description": "Woven Nylon Fabric Dyeing - When Nylon is more 50%",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 10
+                                    },
+                                    {
+                                        "id": 4150,
+                                        "is_default": false,
+                                        "is_optional": false,
+                                        "breakdown_sequence_number": 2,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1716812167986",
+                                        "updated_at": "1716812167986",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1716809797831",
+                                            "updated_at": "1716809797831",
+                                            "id": 626,
+                                            "guid": "10b3ddee3d9b07c7",
+                                            "name": "PET_Knit_Disperse dyeing_Medium shade",
+                                            "description": "PET_Knit_Disperse dyeing_Medium shade",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 11
+                                    },
+                                    {
+                                        "id": 4152,
+                                        "is_default": false,
+                                        "is_optional": false,
+                                        "breakdown_sequence_number": 3,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1716812190066",
+                                        "updated_at": "1716812190066",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1716809916182",
+                                            "updated_at": "1716809916182",
+                                            "id": 627,
+                                            "guid": "dc87513d95364a98",
+                                            "name": "PET_Knit_Disperse dyeing_Dark shade",
+                                            "description": "PET_Knit_Disperse dyeing_Dark shade",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 12
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 3114,
+                                "is_default": false,
+                                "is_optional": true,
+                                "breakdown_sequence_number": 4,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1706775717289",
+                                "updated_at": "1706775717289",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 71,
+                                    "guid": "61e4cf8b5e611424",
+                                    "standardized_name": "Fabric printing",
+                                    "specific_name": "Fabric Printing",
+                                    "description": "Component Template for Fabric Printing",
+                                    "icon": "",
+                                    "output": "Fabric",
+                                    "component_type": {
+                                        "id": 6,
+                                        "name": "Fabric",
+                                        "description": "Fabric",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229265785",
+                                        "updated_at": "1685229265785",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": true,
+                                    "is_aggregate": true,
+                                    "updated_by": null,
+                                    "created_at": "1685818855985",
+                                    "updated_at": "1685818855985"
+                                },
+                                "children": [
+                                    {
+                                        "id": 3117,
+                                        "is_default": true,
+                                        "is_optional": true,
+                                        "breakdown_sequence_number": 1,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1706775717395",
+                                        "updated_at": "1706775717395",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1685826655553",
+                                            "updated_at": "1685826655553",
+                                            "id": 100,
+                                            "guid": "2acfc81060801d9b",
+                                            "name": "Flat Screen Printing - Pigment Paste",
+                                            "description": "Process Technology for Flat Screen Printing",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 13
+                                    },
+                                    {
+                                        "id": 3116,
+                                        "is_default": false,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 3,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1706775717394",
+                                        "updated_at": "1706775717394",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1685826628993",
+                                            "updated_at": "1685826628993",
+                                            "id": 99,
+                                            "guid": "c495acecd93d47e7",
+                                            "name": "Rotary Printing - Pigment Paste",
+                                            "description": "Process Technology for Rotary Printing with Pigment paste",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 14
+                                    },
+                                    {
+                                        "id": 3115,
+                                        "is_default": false,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 2,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1706775717358",
+                                        "updated_at": "1706775717358",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1705988275735",
+                                            "updated_at": "1705988275735",
+                                            "id": 526,
+                                            "guid": "ad88e1179e880030",
+                                            "name": "Flat Screen Printing - Reactive Paste",
+                                            "description": "This is the process technology for flat screen printing using reactive paste",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 15
+                                    },
+                                    {
+                                        "id": 3193,
+                                        "is_default": false,
+                                        "is_optional": false,
+                                        "breakdown_sequence_number": 4,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1706777949069",
+                                        "updated_at": "1706777949069",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1705988008529",
+                                            "updated_at": "1705988008529",
+                                            "id": 524,
+                                            "guid": "078850c7735a2473",
+                                            "name": "Rotary Printing - Reactive Paste",
+                                            "description": "This is the process technology for rotary printing process with reactive paste",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 16
+                                    },
+                                    {
+                                        "id": 4196,
+                                        "is_default": false,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 5,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1718016654139",
+                                        "updated_at": "1718016654139",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1718015854678",
+                                            "updated_at": "1718015854678",
+                                            "id": 628,
+                                            "guid": "e13100da080acaf2",
+                                            "name": "Digital printing",
+                                            "description": "Textile digital printing uses digital technology to print designs directly on fabric, offering high-quality, detailed patterns and easy customization with minimal setup, unlike traditional screenprint",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 17
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 3220,
+                                "is_default": false,
+                                "is_optional": true,
+                                "breakdown_sequence_number": 4,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1706778976886",
+                                "updated_at": "1706778976886",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 423,
+                                    "guid": "7deaea017ea3aee0",
+                                    "standardized_name": "Fabric White Only - Synthetic Fibers",
+                                    "specific_name": "Fabric White Only - Synthetic Fibers",
+                                    "description": "Fabric White Only - Synthetic Fibers",
+                                    "icon": "",
+                                    "output": "Fabric",
+                                    "component_type": {
+                                        "id": 6,
+                                        "name": "Fabric",
+                                        "description": "Fabric",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229265785",
+                                        "updated_at": "1685229265785",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": true,
+                                    "is_aggregate": true,
+                                    "updated_by": null,
+                                    "created_at": "1706778305024",
+                                    "updated_at": "1706778305024"
+                                },
+                                "children": [
+                                    {
+                                        "id": 4146,
+                                        "is_default": null,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 1,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1716811750840",
+                                        "updated_at": "1716811750840",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1705991690948",
+                                            "updated_at": "1705991690948",
+                                            "id": 535,
+                                            "guid": "845e24a162510399",
+                                            "name": "Polyester Cotton Knit Fabric White only",
+                                            "description": "It's a pretreatment process including scouring. This is used for produce only white colour. LCI was conditional approved by Dr. Muthu, need to be update. ",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 18
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 4209,
+                                "is_default": false,
+                                "is_optional": true,
+                                "breakdown_sequence_number": 5,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1718018140261",
+                                "updated_at": "1718018140261",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 570,
+                                    "guid": "6a6c881f5df0cd27",
+                                    "standardized_name": "Puffy printing",
+                                    "specific_name": "Puffy printing",
+                                    "description": "Puffy textile printing uses heat-sensitive inks to create a raised, three-dimensional effect on fabric designs.",
+                                    "icon": "",
+                                    "output": "Printed fabric",
+                                    "component_type": {
+                                        "id": 6,
+                                        "name": "Fabric",
+                                        "description": "Fabric",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229265785",
+                                        "updated_at": "1685229265785",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": false,
+                                    "is_aggregate": true,
+                                    "updated_by": null,
+                                    "created_at": "1718016573286",
+                                    "updated_at": "1718016573286"
+                                },
+                                "children": [
+                                    {
+                                        "id": 4210,
+                                        "is_default": true,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 1,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1718018140377",
+                                        "updated_at": "1718018140377",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1718015919977",
+                                            "updated_at": "1718015919977",
+                                            "id": 629,
+                                            "guid": "15580e4092d86725",
+                                            "name": "Puffy printing",
+                                            "description": "Puffy textile printing uses heat-sensitive inks to create a raised, three-dimensional effect on fabric designs.",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 19
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 4317,
+                                "is_default": false,
+                                "is_optional": true,
+                                "breakdown_sequence_number": 6,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1718888135557",
+                                "updated_at": "1718888135557",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 410,
+                                    "guid": "cd16203a8863de66",
+                                    "standardized_name": "Fabric Finishing",
+                                    "specific_name": "Fabric Finishing",
+                                    "description": "Fabric Finishing",
+                                    "icon": "",
+                                    "output": "Fabric",
+                                    "component_type": {
+                                        "id": 6,
+                                        "name": "Fabric",
+                                        "description": "Fabric",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229265785",
+                                        "updated_at": "1685229265785",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": false,
+                                    "is_aggregate": false,
+                                    "updated_by": null,
+                                    "created_at": "1704266308898",
+                                    "updated_at": "1704266308898"
+                                },
+                                "children": [
+                                    {
+                                        "id": 5504,
+                                        "is_default": null,
+                                        "is_optional": true,
+                                        "breakdown_sequence_number": 1,
+                                        "child_type": "stage",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1737463817043",
+                                        "updated_at": "1737463817043",
+                                        "child_technology": null,
+                                        "child_stage": {
+                                            "id": 409,
+                                            "guid": "35983feb59fb5846",
+                                            "standardized_name": "Fabric Finishing Processes",
+                                            "specific_name": "Fabric Finishing Processes",
+                                            "description": "This is a Fabric Finishing process (Includes both Softener and Antistatic Finishing",
+                                            "icon": "",
+                                            "output": "Fabric",
+                                            "component_type": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "is_root_node": false,
+                                            "is_aggregate": true,
+                                            "updated_by": null,
+                                            "created_at": "1704266184602",
+                                            "updated_at": "1704266184602"
+                                        },
+                                        "children": [
+                                            {
+                                                "id": 5519,
+                                                "is_default": true,
+                                                "is_optional": null,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1737463817293",
+                                                "updated_at": "1737463817293",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1685826723745",
+                                                    "updated_at": "1685826723745",
+                                                    "id": 101,
+                                                    "guid": "5e75b979592c2294",
+                                                    "name": "Softener Finishing for knitting",
+                                                    "description": "Process Technology for Softener Finishing",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 20
+                                            },
+                                            {
+                                                "id": 5517,
+                                                "is_default": false,
+                                                "is_optional": null,
+                                                "breakdown_sequence_number": null,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1737463817289",
+                                                "updated_at": "1737463817289",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1706852221451",
+                                                    "updated_at": "1706852221451",
+                                                    "id": 544,
+                                                    "guid": "97aba5a233d065e9",
+                                                    "name": "Softener Finishing - Weaving",
+                                                    "description": "This is a softener finishing process of fabric",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 21
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": 4319,
+                                        "is_default": null,
+                                        "is_optional": true,
+                                        "breakdown_sequence_number": 2,
+                                        "child_type": "stage",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1718888135655",
+                                        "updated_at": "1718888135655",
+                                        "child_technology": null,
+                                        "child_stage": {
+                                            "id": 395,
+                                            "guid": "b5bbe353e91edfc2",
+                                            "standardized_name": "Compacting",
+                                            "specific_name": "Compacting",
+                                            "description": "Compacting",
+                                            "icon": "",
+                                            "output": "Fabric",
+                                            "component_type": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "is_root_node": false,
+                                            "is_aggregate": true,
+                                            "updated_by": null,
+                                            "created_at": "1703841706655",
+                                            "updated_at": "1703841706655"
+                                        },
+                                        "children": [
+                                            {
+                                                "id": 4325,
+                                                "is_default": true,
+                                                "is_optional": null,
+                                                "breakdown_sequence_number": 1,
+                                                "child_type": "technology",
+                                                "created_by": null,
+                                                "updated_by": null,
+                                                "created_at": "1718888135727",
+                                                "updated_at": "1718888135727",
+                                                "child_technology": {
+                                                    "updated_by": null,
+                                                    "created_by": null,
+                                                    "created_at": "1705745132645",
+                                                    "updated_at": "1705745132645",
+                                                    "id": 522,
+                                                    "guid": "bc231804eb20fe0a",
+                                                    "name": "Compacting",
+                                                    "description": "Compacting",
+                                                    "is_foreground": true,
+                                                    "component_type_id": null,
+                                                    "is_single": null,
+                                                    "type": "SINGLE",
+                                                    "componentType": {
+                                                        "id": 6,
+                                                        "name": "Fabric",
+                                                        "description": "Fabric",
+                                                        "category": "primary",
+                                                        "has_sub_types": false,
+                                                        "tag": "",
+                                                        "value": "",
+                                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                        "created_at": "1685229265785",
+                                                        "updated_at": "1685229265785",
+                                                        "industry_id": {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        },
+                                                        "sub_types": []
+                                                    },
+                                                    "industries": [
+                                                        {
+                                                            "id": 1,
+                                                            "name": "Textile & Footwear",
+                                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                            "created_at": "1685204488",
+                                                            "updated_at": "1710407794997"
+                                                        }
+                                                    ]
+                                                },
+                                                "child_stage": null,
+                                                "children": [],
+                                                "process_technology_sequence_number": 22
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 5288,
+                                "is_default": null,
+                                "is_optional": true,
+                                "breakdown_sequence_number": 8,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1736255087391",
+                                "updated_at": "1736255087391",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 737,
+                                    "guid": "bd3d1fd6424cb2da",
+                                    "standardized_name": "Fabric Cutting",
+                                    "specific_name": "Fabric Cutting",
+                                    "description": "Fabric Cutting",
+                                    "icon": "",
+                                    "output": "Cut Fabric",
+                                    "component_type": {
+                                        "id": 6,
+                                        "name": "Fabric",
+                                        "description": "Fabric",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229265785",
+                                        "updated_at": "1685229265785",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": false,
+                                    "is_aggregate": true,
+                                    "updated_by": null,
+                                    "created_at": "1736253601136",
+                                    "updated_at": "1736253601136"
+                                },
+                                "children": [
+                                    {
+                                        "id": 5289,
+                                        "is_default": true,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": 1,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1736255087487",
+                                        "updated_at": "1736255087487",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1736252155003",
+                                            "updated_at": "1736252155003",
+                                            "id": 981,
+                                            "guid": "1ada16c0733896bf",
+                                            "name": "Fabric Cutting",
+                                            "description": "This is a fabric cutting process",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 6,
+                                                "name": "Fabric",
+                                                "description": "Fabric",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229265785",
+                                                "updated_at": "1685229265785",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 23
+                                    }
+                                ]
+                            }
+                        ],
+                        "child_stage": {
+                            "id": 76,
+                            "guid": "56b05329d24e89c4",
+                            "standardized_name": "Fabric Production - Synthetic Fibers",
+                            "specific_name": "Fabric Production - Synthetic Fibers",
+                            "description": "Process Stage for Fabric Production - Synthetic Fibers",
+                            "icon": "",
+                            "output": "Fabric",
+                            "component_type": {
+                                "id": 6,
+                                "name": "Fabric",
+                                "description": "Fabric",
+                                "category": "primary",
+                                "has_sub_types": false,
+                                "tag": "",
+                                "value": "",
+                                "type": "RAW_MATERIAL_SPECIFIC",
+                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "created_at": "1685229265785",
+                                "updated_at": "1685229265785",
+                                "industry_id": {
+                                    "id": 1,
+                                    "name": "Textile & Footwear",
+                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                    "created_at": "1685204488",
+                                    "updated_at": "1710407794997"
+                                },
+                                "sub_types": []
+                            },
+                            "is_root_node": true,
+                            "is_aggregate": false,
+                            "updated_by": null,
+                            "created_at": "1685820442008",
+                            "updated_at": "1685820442008"
+                        }
+                    }
+                },
+                "request_url": "https://new-lca-service-dev.greenstory.ca/api/v1/process-stage-template/56b05329d24e89c4",
+                "status_code": 200,
+                "level": null,
+                "componenttemplate": null
+            },
+            "tree4": {
+                "component_template_id": "d379b94b4deee42c",
+                "extracted_guid": "d379b94b4deee42c",
+                "component_id": "06c62d1b-e3a1-4541-9091-045c31d77626",
+                "process_id": "9bd37094ab4d9b70",
+                "process_technologies": [
+                    "Yarn production (Spandex)",
+                    "Yarn Production (Nylon)",
+                    "Yarn Production (Polyester)"
+                ],
+                "api_response": {
+                    "result": {
+                        "id": 94,
+                        "is_default": false,
+                        "is_optional": false,
+                        "breakdown_sequence_number": null,
+                        "child_type": "stage",
+                        "created_by": null,
+                        "updated_by": null,
+                        "created_at": "1685818425347",
+                        "updated_at": "1685818425347",
+                        "children": [
+                            {
+                                "id": 4299,
+                                "is_default": true,
+                                "is_optional": false,
+                                "breakdown_sequence_number": 5,
+                                "child_type": "technology",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1718196911429",
+                                "updated_at": "1718196911429",
+                                "child_technology": {
+                                    "updated_by": null,
+                                    "created_by": null,
+                                    "created_at": "1705650477374",
+                                    "updated_at": "1705650477374",
+                                    "id": 519,
+                                    "guid": "2c17713f18247334",
+                                    "name": "Yarn Production (Polyester)",
+                                    "description": "This involves yarn production from polyester fiber",
+                                    "is_foreground": true,
+                                    "component_type_id": null,
+                                    "is_single": null,
+                                    "type": "SINGLE",
+                                    "componentType": {
+                                        "id": 5,
+                                        "name": "Yarn",
+                                        "description": "Yarn from fibre",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229241397",
+                                        "updated_at": "1685229241397",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "industries": [
+                                        {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        }
+                                    ]
+                                },
+                                "child_stage": null,
+                                "children": [],
+                                "process_technology_sequence_number": 1
+                            },
+                            {
+                                "id": 4450,
+                                "is_default": null,
+                                "is_optional": null,
+                                "breakdown_sequence_number": 7,
+                                "child_type": "technology",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1721640334814",
+                                "updated_at": "1721640334814",
+                                "child_technology": {
+                                    "updated_by": null,
+                                    "created_by": null,
+                                    "created_at": "1705658127452",
+                                    "updated_at": "1705658127452",
+                                    "id": 520,
+                                    "guid": "41b1b86da9cd4c18",
+                                    "name": "Yarn Production (Nylon)",
+                                    "description": "This is for yarn production from nylon fibre",
+                                    "is_foreground": true,
+                                    "component_type_id": null,
+                                    "is_single": null,
+                                    "type": "SINGLE",
+                                    "componentType": {
+                                        "id": 5,
+                                        "name": "Yarn",
+                                        "description": "Yarn from fibre",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229241397",
+                                        "updated_at": "1685229241397",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "industries": [
+                                        {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        }
+                                    ]
+                                },
+                                "child_stage": null,
+                                "children": [],
+                                "process_technology_sequence_number": 2
+                            },
+                            {
+                                "id": 5751,
+                                "is_default": null,
+                                "is_optional": null,
+                                "breakdown_sequence_number": 8,
+                                "child_type": "technology",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1739264368311",
+                                "updated_at": "1739264368311",
+                                "child_technology": {
+                                    "updated_by": null,
+                                    "created_by": null,
+                                    "created_at": "1686071762155",
+                                    "updated_at": "1686071762155",
+                                    "id": 156,
+                                    "guid": "b46d777605d19dd3",
+                                    "name": "Yarn production (Spandex)",
+                                    "description": "This involves production of spandex yarn",
+                                    "is_foreground": true,
+                                    "component_type_id": null,
+                                    "is_single": null,
+                                    "type": "SINGLE",
+                                    "componentType": {
+                                        "id": 5,
+                                        "name": "Yarn",
+                                        "description": "Yarn from fibre",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229241397",
+                                        "updated_at": "1685229241397",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "industries": [
+                                        {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        }
+                                    ]
+                                },
+                                "child_stage": null,
+                                "children": [],
+                                "process_technology_sequence_number": 3
+                            }
+                        ],
+                        "child_stage": {
+                            "id": 67,
+                            "guid": "9bd37094ab4d9b70",
+                            "standardized_name": "Yarn Production Synthetic",
+                            "specific_name": "Yarn Production - Polyester and Nylon",
+                            "description": "Process Stage for Yarn Production - Polyester",
+                            "icon": "",
+                            "output": "Polyester Yarn",
+                            "component_type": {
+                                "id": 5,
+                                "name": "Yarn",
+                                "description": "Yarn from fibre",
+                                "category": "primary",
+                                "has_sub_types": false,
+                                "tag": "",
+                                "value": "",
+                                "type": "RAW_MATERIAL_SPECIFIC",
+                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "created_at": "1685229241397",
+                                "updated_at": "1685229241397",
+                                "industry_id": {
+                                    "id": 1,
+                                    "name": "Textile & Footwear",
+                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                    "created_at": "1685204488",
+                                    "updated_at": "1710407794997"
+                                },
+                                "sub_types": []
+                            },
+                            "is_root_node": true,
+                            "is_aggregate": true,
+                            "updated_by": null,
+                            "created_at": "1685818425344",
+                            "updated_at": "1685818425344"
+                        }
+                    }
+                },
+                "request_url": "https://new-lca-service-dev.greenstory.ca/api/v1/process-stage-template/9bd37094ab4d9b70",
+                "status_code": 200,
+                "level": null,
+                "componenttemplate": null
+            },
+            "tree5": {
+                "component_template_id": "183a0d18086e8894",
+                "extracted_guid": "183a0d18086e8894",
+                "component_id": "648194f3-9864-4b34-81df-5c123276e2e4",
+                "process_id": "5a7e7ccc25773a9c",
+                "process_technologies": [
+                    "Polyurethane Foam Production"
+                ],
+                "api_response": {
+                    "result": {
+                        "id": 469,
+                        "is_default": false,
+                        "is_optional": false,
+                        "breakdown_sequence_number": 1,
+                        "child_type": "stage",
+                        "created_by": null,
+                        "updated_by": null,
+                        "created_at": "1692873960613",
+                        "updated_at": "1692873960613",
+                        "children": [
+                            {
+                                "id": 470,
+                                "is_default": true,
+                                "is_optional": false,
+                                "breakdown_sequence_number": 1,
+                                "child_type": "technology",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1692873976971",
+                                "updated_at": "1692873976971",
+                                "child_technology": {
+                                    "updated_by": null,
+                                    "created_by": null,
+                                    "created_at": "1692701145624",
+                                    "updated_at": "1692701145624",
+                                    "id": 248,
+                                    "guid": "5a09f5ad7c878bfe",
+                                    "name": "Polyurethane Foam Production",
+                                    "description": "Polyurethane Foam Production",
+                                    "is_foreground": true,
+                                    "component_type_id": null,
+                                    "is_single": null,
+                                    "type": "AGGREGATE",
+                                    "componentType": {
+                                        "id": 25,
+                                        "name": "Foam",
+                                        "description": "Hard or soft Foams for various synthetic raw materials such as PVC",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "5ae08c9d-171a-4be1-a809-15cd285d5bb6",
+                                        "updated_by": "5ae08c9d-171a-4be1-a809-15cd285d5bb6",
+                                        "created_at": "1685797518976",
+                                        "updated_at": "1685797518976",
+                                        "industry_id": {
+                                            "id": 8,
+                                            "name": "General",
+                                            "description": "This industry encompasses items which can be used across industries such as Electricity, Transport, Fuels etc.",
+                                            "created_at": "1685228250",
+                                            "updated_at": "1689781907485"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "industries": [
+                                        {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        }
+                                    ]
+                                },
+                                "child_stage": null,
+                                "children": [],
+                                "process_technology_sequence_number": 1
+                            }
+                        ],
+                        "child_stage": {
+                            "id": 178,
+                            "guid": "5a7e7ccc25773a9c",
+                            "standardized_name": "Polyurethane foam production",
+                            "specific_name": "Polyurethane foam production",
+                            "description": "Polyurethane foam production",
+                            "icon": "",
+                            "output": "Foam",
+                            "component_type": {
+                                "id": 25,
+                                "name": "Foam",
+                                "description": "Hard or soft Foams for various synthetic raw materials such as PVC",
+                                "category": "primary",
+                                "has_sub_types": false,
+                                "tag": "",
+                                "value": "",
+                                "type": "RAW_MATERIAL_SPECIFIC",
+                                "created_by": "5ae08c9d-171a-4be1-a809-15cd285d5bb6",
+                                "updated_by": "5ae08c9d-171a-4be1-a809-15cd285d5bb6",
+                                "created_at": "1685797518976",
+                                "updated_at": "1685797518976",
+                                "industry_id": {
+                                    "id": 8,
+                                    "name": "General",
+                                    "description": "This industry encompasses items which can be used across industries such as Electricity, Transport, Fuels etc.",
+                                    "created_at": "1685228250",
+                                    "updated_at": "1689781907485"
+                                },
+                                "sub_types": []
+                            },
+                            "is_root_node": true,
+                            "is_aggregate": true,
+                            "updated_by": null,
+                            "created_at": "1692873960611",
+                            "updated_at": "1692873960611"
+                        }
+                    }
+                },
+                "request_url": "https://new-lca-service-dev.greenstory.ca/api/v1/process-stage-template/5a7e7ccc25773a9c",
+                "status_code": 200,
+                "level": null,
+                "componenttemplate": null
+            },
+            "tree6": {
+                "component_template_id": "49ce2c1bf2749063",
+                "extracted_guid": "49ce2c1bf2749063",
+                "component_id": "e786b7d5-e77e-45be-add0-b4816a5ec60f",
+                "process_id": "5f14dfe442e9e5e3",
+                "process_technologies": [
+                    "Amni soul yarn",
+                    "Yarn Production (Nylon)"
+                ],
+                "api_response": {
+                    "result": {
+                        "id": 203,
+                        "is_default": false,
+                        "is_optional": false,
+                        "breakdown_sequence_number": null,
+                        "child_type": "stage",
+                        "created_by": null,
+                        "updated_by": null,
+                        "created_at": "1685832359061",
+                        "updated_at": "1685832359061",
+                        "children": [
+                            {
+                                "id": 4437,
+                                "is_default": null,
+                                "is_optional": null,
+                                "breakdown_sequence_number": 1,
+                                "child_type": "stage",
+                                "created_by": null,
+                                "updated_by": null,
+                                "created_at": "1721221685364",
+                                "updated_at": "1721221685364",
+                                "child_technology": null,
+                                "child_stage": {
+                                    "id": 94,
+                                    "guid": "fad0bda06ad028d3",
+                                    "standardized_name": "Yarn Production - Nylon",
+                                    "specific_name": "Yarn Production - Nylon",
+                                    "description": "Yarn Production - Nylon",
+                                    "icon": "",
+                                    "output": "Yarn",
+                                    "component_type": {
+                                        "id": 5,
+                                        "name": "Yarn",
+                                        "description": "Yarn from fibre",
+                                        "category": "primary",
+                                        "has_sub_types": false,
+                                        "tag": "",
+                                        "value": "",
+                                        "type": "RAW_MATERIAL_SPECIFIC",
+                                        "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                        "created_at": "1685229241397",
+                                        "updated_at": "1685229241397",
+                                        "industry_id": {
+                                            "id": 1,
+                                            "name": "Textile & Footwear",
+                                            "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                            "created_at": "1685204488",
+                                            "updated_at": "1710407794997"
+                                        },
+                                        "sub_types": []
+                                    },
+                                    "is_root_node": true,
+                                    "is_aggregate": true,
+                                    "updated_by": null,
+                                    "created_at": "1685832749538",
+                                    "updated_at": "1685832749538"
+                                },
+                                "children": [
+                                    {
+                                        "id": 4439,
+                                        "is_default": true,
+                                        "is_optional": null,
+                                        "breakdown_sequence_number": null,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1721221685527",
+                                        "updated_at": "1721221685527",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1705658127452",
+                                            "updated_at": "1705658127452",
+                                            "id": 520,
+                                            "guid": "41b1b86da9cd4c18",
+                                            "name": "Yarn Production (Nylon)",
+                                            "description": "This is for yarn production from nylon fibre",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 5,
+                                                "name": "Yarn",
+                                                "description": "Yarn from fibre",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229241397",
+                                                "updated_at": "1685229241397",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 1
+                                    },
+                                    {
+                                        "id": 4790,
+                                        "is_default": null,
+                                        "is_optional": false,
+                                        "breakdown_sequence_number": 2,
+                                        "child_type": "technology",
+                                        "created_by": null,
+                                        "updated_by": null,
+                                        "created_at": "1728537617889",
+                                        "updated_at": "1728537617889",
+                                        "child_technology": {
+                                            "updated_by": null,
+                                            "created_by": null,
+                                            "created_at": "1728289072175",
+                                            "updated_at": "1728289072175",
+                                            "id": 835,
+                                            "guid": "fdbc8cdd15244474",
+                                            "name": "Amni soul yarn",
+                                            "description": "Primary data for amni soul",
+                                            "is_foreground": true,
+                                            "component_type_id": null,
+                                            "is_single": null,
+                                            "type": "SINGLE",
+                                            "componentType": {
+                                                "id": 5,
+                                                "name": "Yarn",
+                                                "description": "Yarn from fibre",
+                                                "category": "primary",
+                                                "has_sub_types": false,
+                                                "tag": "",
+                                                "value": "",
+                                                "type": "RAW_MATERIAL_SPECIFIC",
+                                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                                "created_at": "1685229241397",
+                                                "updated_at": "1685229241397",
+                                                "industry_id": {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                },
+                                                "sub_types": []
+                                            },
+                                            "industries": [
+                                                {
+                                                    "id": 1,
+                                                    "name": "Textile & Footwear",
+                                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                                    "created_at": "1685204488",
+                                                    "updated_at": "1710407794997"
+                                                }
+                                            ]
+                                        },
+                                        "child_stage": null,
+                                        "children": [],
+                                        "process_technology_sequence_number": 2
+                                    }
+                                ]
+                            }
+                        ],
+                        "child_stage": {
+                            "id": 93,
+                            "guid": "5f14dfe442e9e5e3",
+                            "standardized_name": "Yarn Production - Staple Fiber Nylon",
+                            "specific_name": "Yarn Production - Staple Fiber Nylon",
+                            "description": "Yarn Production - Staple Fiber Nylon",
+                            "icon": "",
+                            "output": "Fiber",
+                            "component_type": {
+                                "id": 4,
+                                "name": "Fiber",
+                                "description": "Textile Fibres",
+                                "category": "primary",
+                                "has_sub_types": false,
+                                "tag": "",
+                                "value": "",
+                                "type": "RAW_MATERIAL_SPECIFIC",
+                                "created_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "updated_by": "891bed8f-43e2-4c83-9c62-a6dfa590ec7a",
+                                "created_at": "1685229179179",
+                                "updated_at": "1685229179179",
+                                "industry_id": {
+                                    "id": 1,
+                                    "name": "Textile & Footwear",
+                                    "description": "The most general term and applies to any way of cloth or goods produced by either weaving, knitting, or felting.",
+                                    "created_at": "1685204488",
+                                    "updated_at": "1710407794997"
+                                },
+                                "sub_types": []
+                            },
+                            "is_root_node": true,
+                            "is_aggregate": false,
+                            "updated_by": null,
+                            "created_at": "1685832359059",
+                            "updated_at": "1685832359059"
+                        }
+                    }
+                },
+                "request_url": "https://new-lca-service-dev.greenstory.ca/api/v1/process-stage-template/5f14dfe442e9e5e3",
+                "status_code": 200,
+                "level": null,
+                "componenttemplate": null
+            }
+        }

@@ -1,0 +1,1872 @@
+{
+    "webhook_url": "https://new-product-service-dev.greenstory.ca/api/2025-08/product-automation/handle-response-from-ai%22",
+    "excel": null,
+    "pdf": {
+        "url": "https://gsstatic-dev.greenstory.ca/asset-lib/demo/tshirt_BOM_Demo_file_9cf82c71.pdf",
+        "document_id": "68b46f9d8f7d53c3bdb1c"
+    },
+    "tracking_id": "ffa2f5bc-90b9-409c-9613-a93f-12d50e7c3c05",
+    "status": "success",
+    "extracted_data": {
+        "product_details": [
+            {
+                "extracted": {
+                    "product_type": "",
+                    "code": "AL2004",
+                    "name": "Womens T-shirt",
+                    "category_id": "Apparel",
+                    "sub_category_id": "T-shirt",
+                    "style_id": "Other",
+                    "additional_attributes[0]": "Women",
+                    "weight": "0.20 kg",
+                    "uom_id": "kg",
+                    "supply_chain_id": " ",
+                    "sku": "CODE 0001",
+                    "variation_attribute_size": "S-L",
+                    "variation_attribute_colour": "Deep Black, Deep Sea Green, Orange You Fancy",
+                    "attr_category": "Women",
+                    "assembly_supplier": "",
+                    "materials": [],
+                    "year": "",
+                    "season": "",
+                    "description": ""
+                },
+                "matched_with": {
+                    "product_type": "variant",
+                    "code": "0001",
+                    "name": "Womens T-shirt",
+                    "category_id": 3,
+                    "sub_category_id": 9,
+                    "style_id": 192,
+                    "additional_attributes[0]": {
+                        "attribute_id": 3,
+                        "attribute_values": [
+                            "Women"
+                        ]
+                    },
+                    "weight": "0.20",
+                    "uom_id": "kg(s)",
+                    "supply_chain_id": " ",
+                    "category_name": "apparels",
+                    "sub_category_name": "T-Shirt",
+                    "style_name": "Other",
+                    "sku": "AL2004",
+                    "variation_attribute_size": "S-L",
+                    "variation_attribute_colour": "Deep Black, Deep Sea Green, Orange You Fancy",
+                    "assembly_supplier": "",
+                    "materials": [],
+                    "year": "",
+                    "season": "",
+                    "description": "Product: Womens T-shirt"
+                },
+                "selected": {
+                    "product_type": "variant",
+                    "code": "0001",
+                    "name": "Womens T-shirt",
+                    "category_id": 3,
+                    "sub_category_id": 9,
+                    "style_id": 192,
+                    "additional_attributes[0]": {
+                        "attribute_id": 3,
+                        "attribute_values": [
+                            "Women"
+                        ]
+                    },
+                    "weight": "0.20",
+                    "uom_id": "kg(s)",
+                    "supply_chain_id": "",
+                    "category_name": "apparels",
+                    "sub_category_name": "T-Shirt",
+                    "style_name": "Other",
+                    "sku": "AL2004",
+                    "variation_attribute_size": "S-L",
+                    "variation_attribute_colour": "Deep Black, Deep Sea Green, Orange You Fancy",
+                    "assembly_supplier": "",
+                    "materials": [],
+                    "year": "",
+                    "season": "",
+                    "description": "Product: Womens T-shirt"
+                },
+                "match_status": "",
+                "match_percentage": ""
+            }
+        ],
+        "components": [
+            {
+                "extracted": {
+                    "component_code": "130001",
+                    "component_name": "Organic Cotton",
+                    "component_type": "Fabric",
+                    "component_composition": "100% Organic Cotton",
+                    "component_supplier": "Arvind",
+                    "is_primary": true,
+                    "component_weight": 0.002,
+                    "component_weight_unit": "kg(s)"
+                },
+                "matched_with": [
+                    {
+                        "id": "719fe90b-c465-4bde-98db-b74fd2d5e0e0",
+                        "public_name": "Fabric",
+                        "component_template_id": "e82add6fac8ceb27",
+                        "is_linked": true,
+                        "weight": null,
+                        "internal_code": "Organic Cotton Fabric:",
+                        "internal_name": "Organic Cotton Fabri",
+                        "supplier_id": "1163",
+                        "gsm_id": "59e00c704e194044",
+                        "gsm_supplier_info": "China",
+                        "relation_type": "PERCENTAGE",
+                        "componentType": {
+                            "id": 6,
+                            "name": "Fabric"
+                        },
+                        "rawMaterials": [
+                            {
+                                "id": 5895,
+                                "rawMaterial": {
+                                    "id": 12,
+                                    "name": "Organic Cotton"
+                                },
+                                "percentage": 100
+                            }
+                        ],
+                        "supplier": {
+                            "id": "1163",
+                            "name": null
+                        },
+                        "match_score": 0.9574270248413086,
+                        "similarity_score": 0.9574270248413086,
+                        "match_source": "CLIENT_LIBRARY",
+                        "supplier_info": {
+                            "primary_supplier": {
+                                "selected": {
+                                    "facility_details": [
+                                        {
+                                            "id": "1098",
+                                            "created_at": "2024-04-30 11:21:46.338079+00:00",
+                                            "modified_at": "2024-04-30 11:21:46.338079+00:00",
+                                            "name": "Kamal Yarn",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "2",
+                                                    "name": "Spinning"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "12",
+                                                    "name": "Cotton linter cultivation"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Kamal Yarn",
+                                                "state": "7",
+                                                "country": "Bangladesh",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "BD-7",
+                                                "latitude": "54.063736",
+                                                "longitude": "-132.24283"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1163,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "supplier_id": "1163",
+                                    "is_supplier_changes": false,
+                                    "supplier_by_admin": false
+                                },
+                                "matched_with": []
+                            },
+                            "secondary_suppliers": [],
+                            "match_status": {
+                                "match_percentage": "96",
+                                "match_status": null
+                            }
+                        }
+                    },
+                    {
+                        "id": "6162721c-b54f-466c-8d02-06415d6911a7",
+                        "public_name": "Fabric",
+                        "component_template_id": "e82add6fac8ceb27",
+                        "is_linked": true,
+                        "weight": null,
+                        "internal_code": " Cotton Fabric",
+                        "internal_name": "Organic ",
+                        "supplier_id": "1165",
+                        "gsm_id": "59e00c704e194044",
+                        "gsm_supplier_info": "China",
+                        "relation_type": "PERCENTAGE",
+                        "componentType": {
+                            "id": 6,
+                            "name": "Fabric"
+                        },
+                        "rawMaterials": [
+                            {
+                                "id": 5895,
+                                "rawMaterial": {
+                                    "id": 12,
+                                    "name": "Organic Cotton"
+                                },
+                                "percentage": 100
+                            }
+                        ],
+                        "supplier": {
+                            "id": "1165",
+                            "name": null
+                        },
+                        "match_score": 0.9460997581481934,
+                        "similarity_score": 0.9460997581481934,
+                        "match_source": "CLIENT_LIBRARY",
+                        "supplier_info": {
+                            "primary_supplier": {
+                                "selected": {
+                                    "facility_details": [
+                                        {
+                                            "id": "1098",
+                                            "created_at": "2024-04-30 11:21:46.338079+00:00",
+                                            "modified_at": "2024-04-30 11:21:46.338079+00:00",
+                                            "name": "Kamal Yarn",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "2",
+                                                    "name": "Spinning"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "12",
+                                                    "name": "Cotton linter cultivation"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Kamal Yarn",
+                                                "state": "7",
+                                                "country": "Bangladesh",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "BD-7",
+                                                "latitude": "54.063736",
+                                                "longitude": "-132.24283"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1163,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "supplier_id": "1165",
+                                    "is_supplier_changes": false,
+                                    "supplier_by_admin": false
+                                },
+                                "matched_with": []
+                            },
+                            "secondary_suppliers": [],
+                            "match_status": {
+                                "match_percentage": "95",
+                                "match_status": null
+                            }
+                        }
+                    },
+                    {
+                        "id": "f95adb61-ecbb-4225-a7a1-5c25714bfeaa",
+                        "public_name": "Fabric",
+                        "component_template_id": "e82add6fac8ceb27",
+                        "is_linked": true,
+                        "weight": null,
+                        "internal_code": "GSC_000011",
+                        "internal_name": "Organic Cotton Fabric",
+                        "supplier_id": "1242",
+                        "gsm_id": null,
+                        "gsm_supplier_info": null,
+                        "relation_type": "PERCENTAGE",
+                        "componentType": {
+                            "id": 6,
+                            "name": "Fabric"
+                        },
+                        "rawMaterials": [
+                            {
+                                "id": 5895,
+                                "rawMaterial": {
+                                    "id": 12,
+                                    "name": "Organic Cotton"
+                                },
+                                "percentage": 100
+                            }
+                        ],
+                        "supplier": {
+                            "id": "1242",
+                            "name": null
+                        },
+                        "match_score": 0.9116845726966858,
+                        "similarity_score": 0.9116845726966858,
+                        "match_source": "CLIENT_LIBRARY",
+                        "supplier_info": {
+                            "primary_supplier": {
+                                "selected": {
+                                    "facility_details": [
+                                        {
+                                            "id": "1098",
+                                            "created_at": "2024-04-30 11:21:46.338079+00:00",
+                                            "modified_at": "2024-04-30 11:21:46.338079+00:00",
+                                            "name": "Kamal Yarn",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "2",
+                                                    "name": "Spinning"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "12",
+                                                    "name": "Cotton linter cultivation"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Kamal Yarn",
+                                                "state": "7",
+                                                "country": "Bangladesh",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "BD-7",
+                                                "latitude": "54.063736",
+                                                "longitude": "-132.24283"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1163,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "supplier_id": "1242",
+                                    "is_supplier_changes": false,
+                                    "supplier_by_admin": false
+                                },
+                                "matched_with": []
+                            },
+                            "secondary_suppliers": [],
+                            "match_status": {
+                                "match_percentage": "91",
+                                "match_status": null
+                            }
+                        }
+                    }
+                ],
+                "selected": {
+                    "id": "719fe90b-c465-4bde-98db-b74fd2d5e0e0",
+                    "public_name": "Fabric",
+                    "component_template_id": "e82add6fac8ceb27",
+                    "is_linked": true,
+                    "weight": null,
+                    "internal_code": "Organic Cotton Fabric:",
+                    "internal_name": "Organic Cotton Fabri",
+                    "supplier_id": "1163",
+                    "gsm_id": "59e00c704e194044",
+                    "gsm_supplier_info": "China",
+                    "relation_type": "PERCENTAGE",
+                    "componentType": {
+                        "id": 6,
+                        "name": "Fabric"
+                    },
+                    "rawMaterials": [
+                        {
+                            "id": 5895,
+                            "rawMaterial": {
+                                "id": 12,
+                                "name": "Organic Cotton"
+                            },
+                            "percentage": 100
+                        }
+                    ],
+                    "supplier": {
+                        "id": "1163",
+                        "name": null
+                    },
+                    "match_score": 0.9574270248413086,
+                    "similarity_score": 0.9574270248413086,
+                    "match_source": "CLIENT_LIBRARY",
+                    "supplier_info": {
+                        "primary_supplier": {
+                            "selected": {
+                                "facility_details": [
+                                    {
+                                        "id": "1098",
+                                        "created_at": "2024-04-30 11:21:46.338079+00:00",
+                                        "modified_at": "2024-04-30 11:21:46.338079+00:00",
+                                        "name": "Kamal Yarn",
+                                        "type_ids": "1",
+                                        "process": [
+                                            {
+                                                "id": "1",
+                                                "name": "Ginning"
+                                            },
+                                            {
+                                                "id": "3",
+                                                "name": "Fabric manufacturing (weaving or knitting)"
+                                            },
+                                            {
+                                                "id": "2",
+                                                "name": "Spinning"
+                                            },
+                                            {
+                                                "id": "7",
+                                                "name": "Assembly (cut and sew)"
+                                            },
+                                            {
+                                                "id": "5",
+                                                "name": "Cultivation & Harvesting"
+                                            },
+                                            {
+                                                "id": "12",
+                                                "name": "Cotton linter cultivation"
+                                            }
+                                        ],
+                                        "address": {
+                                            "city": "Kamal Yarn",
+                                            "state": "7",
+                                            "country": "Bangladesh",
+                                            "postal_code": "123456",
+                                            "address_line_one": "Dummy",
+                                            "geo_code": "BD-7",
+                                            "latitude": "54.063736",
+                                            "longitude": "-132.24283"
+                                        },
+                                        "sustainability_source": null,
+                                        "active": "True",
+                                        "supplier_id": 1163,
+                                        "verify_status": "pending"
+                                    }
+                                ],
+                                "supplier_id": "1163",
+                                "is_supplier_changes": false,
+                                "supplier_by_admin": false
+                            },
+                            "matched_with": [
+                                {
+                                    "supplier_id": 67,
+                                    "supplier_name": "Arvind Mills",
+                                    "facility_details": [
+                                        {
+                                            "id": "54",
+                                            "created_at": "2023-07-07 14:55:43.395919+00:00",
+                                            "modified_at": "2023-07-07 14:55:43.395919+00:00",
+                                            "name": "Arvind Mills - Spinning Mills",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "2",
+                                                    "name": "Spinning"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "KOLKATA",
+                                                "state": "WB",
+                                                "country": "India",
+                                                "postal_code": "700 001",
+                                                "address_line_one": "SAMRIDDHI BHAWAN, 1 STRAND ROAD",
+                                                "geo_code": "IN-WB",
+                                                "latitude": "22.5686651",
+                                                "longitude": "88.3418944"
+                                            },
+                                            "sustainability_source": [
+                                                {
+                                                    "id": "2",
+                                                    "name": "Renewable resources"
+                                                }
+                                            ],
+                                            "active": "True",
+                                            "supplier_id": 67,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "match_score": 0.9,
+                                    "rank": 1,
+                                    "match_source": "CLIENT_LIBRARY",
+                                    "supplier_by_admin": false
+                                },
+                                {
+                                    "supplier_id": 69,
+                                    "supplier_name": "Aravind supplier",
+                                    "facility_details": [
+                                        {
+                                            "id": "55",
+                                            "created_at": "2023-07-14 13:48:10.532942+00:00",
+                                            "modified_at": "2023-07-14 13:48:10.532942+00:00",
+                                            "name": "Aravind Fabric Mills",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Thiruppur",
+                                                "state": "TN",
+                                                "country": "India",
+                                                "postal_code": "685620",
+                                                "address_line_one": "Plot 1",
+                                                "geo_code": "null",
+                                                "latitude": "11.101782",
+                                                "longitude": "77.345192"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 69,
+                                            "verify_status": "pending"
+                                        },
+                                        {
+                                            "id": "227",
+                                            "created_at": "2023-08-23 07:31:13.041213+00:00",
+                                            "modified_at": "2023-08-23 07:31:13.041213+00:00",
+                                            "name": "Arvind Fabric Making Facility",
+                                            "type_ids": "2",
+                                            "process": [
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Bangalore",
+                                                "state": "KA",
+                                                "country": "India",
+                                                "postal_code": "560021",
+                                                "address_line_one": "Bangalore",
+                                                "geo_code": "IN-KA",
+                                                "latitude": "12.928575",
+                                                "longitude": "77.585721"
+                                            },
+                                            "sustainability_source": [
+                                                {
+                                                    "id": "5",
+                                                    "name": "Renewable Resources (Solar, Wind etc)"
+                                                }
+                                            ],
+                                            "active": "True",
+                                            "supplier_id": 69,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "match_score": 0.7500000000000001,
+                                    "rank": 2,
+                                    "match_source": "CLIENT_LIBRARY",
+                                    "supplier_by_admin": false
+                                },
+                                {
+                                    "supplier_id": 1066,
+                                    "supplier_name": "India_Orissa_Dummy",
+                                    "facility_details": [
+                                        {
+                                            "id": "995",
+                                            "created_at": "2024-02-20 06:11:49.183996+00:00",
+                                            "modified_at": "2024-02-20 06:11:49.183996+00:00",
+                                            "name": "Dummy_India_ORISSA ",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "2",
+                                                    "name": "Spinning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "4",
+                                                    "name": "Dyeing & Finishing"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "6",
+                                                    "name": "Printing"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                },
+                                                {
+                                                    "id": "12",
+                                                    "name": "Cotton linter cultivation"
+                                                },
+                                                {
+                                                    "id": "36",
+                                                    "name": "Raw material production"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Dummy",
+                                                "state": "OR",
+                                                "country": "India",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "IN-OR",
+                                                "latitude": "20.2329317895678",
+                                                "longitude": "84.5259379118401"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1066,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "match_score": 0.6000000000000001,
+                                    "rank": 3,
+                                    "match_source": "CLIENT_LIBRARY",
+                                    "supplier_by_admin": false
+                                }
+                            ]
+                        },
+                        "secondary_suppliers": [],
+                        "match_status": {
+                            "match_percentage": "96",
+                            "match_status": "CLIENT_LIBRARY"
+                        }
+                    },
+                    "upstream": [
+                        {
+                            "templateChainNode_guid": null,
+                            "component_template_id": "f11a9df7a1efa7e2",
+                            "component_id": "74144629-fa96-4479-8748-6287f79370bc",
+                            "process_technologies": [
+                                {
+                                    "process_technology_id": "fc8c5a7636cd4fcf",
+                                    "process_technology_name": "Organic Cotton Cultivation",
+                                    "process_technology_description": "Organic Cotton Cultivation",
+                                    "process_technology_path": [
+                                        "f11a9df7a1efa7e2"
+                                    ],
+                                    "process_technology_sequence_number": 1,
+                                    "componentTemplate": {
+                                        "guid": "f11a9df7a1efa7e2",
+                                        "name": "Organic Cotton Cultivation",
+                                        "componentType": {
+                                            "id": "12",
+                                            "name": "Plant product"
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "templateChainNode_guid": null,
+                            "component_template_id": "e82add6fac8ceb27",
+                            "component_id": "719fe90b-c465-4bde-98db-b74fd2d5e0e0",
+                            "process_technologies": [
+                                {
+                                    "process_technology_id": "3673a64513145fdc",
+                                    "process_technology_name": "Airjet weaving",
+                                    "process_technology_description": "Process Technology for Weaving",
+                                    "process_technology_path": [
+                                        "e82add6fac8ceb27",
+                                        "dbc5f9b9e771282e",
+                                        "f3225d3eae99a3b8"
+                                    ],
+                                    "process_technology_sequence_number": 4,
+                                    "componentTemplate": {
+                                        "guid": "e82add6fac8ceb27",
+                                        "name": "Airjet weaving",
+                                        "componentType": {
+                                            "id": "6",
+                                            "name": "Fabric"
+                                        }
+                                    }
+                                },
+                                {
+                                    "process_technology_id": "65731651dc6be37e",
+                                    "process_technology_name": "Woven cotton fabric dyeing",
+                                    "process_technology_description": "Fabric dyeing data for woven cotton fabric. This data can be used for lyocell also.",
+                                    "process_technology_path": [
+                                        "e82add6fac8ceb27",
+                                        "cebec8e36fadb859",
+                                        "3c6209038f4fe880"
+                                    ],
+                                    "process_technology_sequence_number": 16,
+                                    "componentTemplate": {
+                                        "guid": "e82add6fac8ceb27",
+                                        "name": "Woven cotton fabric dyeing",
+                                        "componentType": {
+                                            "id": "6",
+                                            "name": "Fabric"
+                                        }
+                                    }
+                                },
+                                {
+                                    "process_technology_id": "97aba5a233d065e9",
+                                    "process_technology_name": "Softener Finishing - Weaving",
+                                    "process_technology_description": "This is a softener finishing process of fabric",
+                                    "process_technology_path": [
+                                        "e82add6fac8ceb27",
+                                        "cd16203a8863de66",
+                                        "35983feb59fb5846"
+                                    ],
+                                    "process_technology_sequence_number": 29,
+                                    "componentTemplate": {
+                                        "guid": "e82add6fac8ceb27",
+                                        "name": "Softener Finishing - Weaving",
+                                        "componentType": {
+                                            "id": "6",
+                                            "name": "Fabric"
+                                        }
+                                    }
+                                },
+                                {
+                                    "process_technology_id": "1ada16c0733896bf",
+                                    "process_technology_name": "Fabric Cutting",
+                                    "process_technology_description": "This is a fabric cutting process",
+                                    "process_technology_path": [
+                                        "e82add6fac8ceb27",
+                                        "bd3d1fd6424cb2da"
+                                    ],
+                                    "process_technology_sequence_number": 39,
+                                    "componentTemplate": {
+                                        "guid": "e82add6fac8ceb27",
+                                        "name": "Fabric Cutting",
+                                        "componentType": {
+                                            "id": "6",
+                                            "name": "Fabric"
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "templateChainNode_guid": null,
+                            "component_template_id": "8fa3cddeb9415f57",
+                            "component_id": "0ba27367-6c89-470e-9a84-20cc1a986358",
+                            "process_technologies": [
+                                {
+                                    "process_technology_id": "a73f7ebfa5a6df59",
+                                    "process_technology_name": "Ginning - Organic cotton",
+                                    "process_technology_description": "Process stage for ginning Cotton (Organic Cotton)",
+                                    "process_technology_path": [
+                                        "8fa3cddeb9415f57",
+                                        "2d72f11798c5af87"
+                                    ],
+                                    "process_technology_sequence_number": 1,
+                                    "componentTemplate": {
+                                        "guid": "8fa3cddeb9415f57",
+                                        "name": "Ginning - Organic cotton",
+                                        "componentType": {
+                                            "id": "4",
+                                            "name": "Fiber"
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "templateChainNode_guid": null,
+                            "component_template_id": "ad4770c29934b5ff",
+                            "component_id": "42536ed9-48f6-4e42-8f1f-dc894376ea57",
+                            "process_technologies": [
+                                {
+                                    "process_technology_id": "93cc797ec2094d22",
+                                    "process_technology_name": "Ring Spinning - For Weaving ",
+                                    "process_technology_description": "Yarn production through ring spinning - For Weaving ",
+                                    "process_technology_path": [
+                                        "ad4770c29934b5ff",
+                                        "daec49f805245794",
+                                        "48a1ea2ff3323a55"
+                                    ],
+                                    "process_technology_sequence_number": 2,
+                                    "componentTemplate": {
+                                        "guid": "ad4770c29934b5ff",
+                                        "name": "Ring Spinning - For Weaving ",
+                                        "componentType": {
+                                            "id": "5",
+                                            "name": "Yarn"
+                                        }
+                                    }
+                                },
+                                {
+                                    "process_technology_id": "b03d1479e849298e",
+                                    "process_technology_name": "Yarn Dyeing and Sizing",
+                                    "process_technology_description": "This is the generic yarn dyeing process",
+                                    "process_technology_path": [
+                                        "ad4770c29934b5ff",
+                                        "daec49f805245794",
+                                        "c065f9c48920367a"
+                                    ],
+                                    "process_technology_sequence_number": 10,
+                                    "componentTemplate": {
+                                        "guid": "ad4770c29934b5ff",
+                                        "name": "Yarn Dyeing and Sizing",
+                                        "componentType": {
+                                            "id": "5",
+                                            "name": "Yarn"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "match_status": {
+                    "match_status": "CLIENT_LIBRARY",
+                    "percentage": 0.9574
+                },
+                "comments": ""
+            },
+            {
+                "extracted": {
+                    "component_code": "683001",
+                    "component_name": "Label",
+                    "component_type": "Other",
+                    "component_composition": "",
+                    "component_supplier": "GMS",
+                    "is_primary": false,
+                    "component_weight": 0.002,
+                    "component_weight_unit": "kg(s)"
+                },
+                "matched_with": [
+                    {
+                        "templateChainNode_guid": "6a8d1dd67f7144fb",
+                        "componentTemplate_id": 157,
+                        "componentTemplate_guid": "746bc5a2d1ab8e0b",
+                        "componentTemplate_name": "Label-rPET",
+                        "componentTemplate_description": "Component template for Label",
+                        "componentTemplate_relation_type": "PERCENTAGE",
+                        "componentTemplate_icon": "https://storage.googleapis.com/cms-staging-storage/global/Label_svg_2025_01_29_T09_38_41_b13b20e003.192z",
+                        "componentType_id": 9,
+                        "componentType_name": "Label",
+                        "componentType_type": "RAW_MATERIAL_SPECIFIC",
+                        "rawMaterials": [
+                            {
+                                "rawMaterial_id": 20,
+                                "rawMaterial_name": "Recycled Polyester"
+                            }
+                        ],
+                        "supplier_name": "Label-rPET",
+                        "supplier": {
+                            "id": null,
+                            "name": "Label-rPET"
+                        },
+                        "match_score": 0.4362277340888977,
+                        "similarity_score": 0.4362277340888977,
+                        "match_source": "GREENSTORY_LIBRARY",
+                        "supplier_info": {
+                            "primary_supplier": {
+                                "selected": {
+                                    "facility_details": [
+                                        {
+                                            "id": "1088",
+                                            "created_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "modified_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "name": "GMS Textiles",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "GMS Textiles",
+                                                "state": "5",
+                                                "country": "Bangladesh",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "BD-5",
+                                                "latitude": "35.358816",
+                                                "longitude": "-81.932381"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1155,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "supplier_id": "1155",
+                                    "is_supplier_changes": true,
+                                    "supplier_by_admin": false
+                                },
+                                "matched_with": []
+                            },
+                            "secondary_suppliers": [],
+                            "match_status": {
+                                "match_percentage": "44",
+                                "match_status": null
+                            }
+                        }
+                    },
+                    {
+                        "templateChainNode_guid": "0f0f370c6289e0b2",
+                        "componentTemplate_id": 1375,
+                        "componentTemplate_guid": "7647215ceae842b2",
+                        "componentTemplate_name": "Label-PET ",
+                        "componentTemplate_description": "Label made up from PET fabric.",
+                        "componentTemplate_relation_type": "FIXED",
+                        "componentTemplate_icon": "https://storage.googleapis.com/cms-staging-storage/global/Label_svg_2025_01_29_T09_38_41_b13b20e003.192z",
+                        "componentType_id": 9,
+                        "componentType_name": "Label",
+                        "componentType_type": "RAW_MATERIAL_SPECIFIC",
+                        "rawMaterials": [
+                            {
+                                "rawMaterial_id": 7,
+                                "rawMaterial_name": "Polyester"
+                            }
+                        ],
+                        "supplier_name": "Label-PET ",
+                        "supplier": {
+                            "id": null,
+                            "name": "Label-PET "
+                        },
+                        "match_score": 0.40867512941360473,
+                        "similarity_score": 0.40867512941360473,
+                        "match_source": "GREENSTORY_LIBRARY",
+                        "supplier_info": {
+                            "primary_supplier": {
+                                "selected": {
+                                    "facility_details": [
+                                        {
+                                            "id": "1088",
+                                            "created_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "modified_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "name": "GMS Textiles",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "GMS Textiles",
+                                                "state": "5",
+                                                "country": "Bangladesh",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "BD-5",
+                                                "latitude": "35.358816",
+                                                "longitude": "-81.932381"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1155,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "supplier_id": "1155",
+                                    "is_supplier_changes": true,
+                                    "supplier_by_admin": false
+                                },
+                                "matched_with": []
+                            },
+                            "secondary_suppliers": [],
+                            "match_status": {
+                                "match_percentage": "41",
+                                "match_status": null
+                            }
+                        }
+                    },
+                    {
+                        "templateChainNode_guid": "457b9055d8ed2757",
+                        "componentTemplate_id": 1438,
+                        "componentTemplate_guid": "2d5d594ae87566a7",
+                        "componentTemplate_name": "School/book bag",
+                        "componentTemplate_description": "a bag of a type used to carry books and other school essentials",
+                        "componentTemplate_relation_type": "FIXED",
+                        "componentTemplate_icon": "https://storage.googleapis.com/cms-staging-storage/global/Bags_svg_2025_01_29_T09_07_56_77a2b08d84.261z",
+                        "componentType_id": 74,
+                        "componentType_name": "Bags",
+                        "componentType_type": "CATEGORY_SPECIFIC",
+                        "rawMaterials": [
+                            {
+                                "rawMaterial_id": null,
+                                "rawMaterial_name": null
+                            }
+                        ],
+                        "supplier_name": "School/book bag",
+                        "supplier": {
+                            "id": null,
+                            "name": "School/book bag"
+                        },
+                        "match_score": 0.375376935005188,
+                        "similarity_score": 0.375376935005188,
+                        "match_source": "GREENSTORY_LIBRARY",
+                        "supplier_info": {
+                            "primary_supplier": {
+                                "selected": {
+                                    "facility_details": [
+                                        {
+                                            "id": "1088",
+                                            "created_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "modified_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "name": "GMS Textiles",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "GMS Textiles",
+                                                "state": "5",
+                                                "country": "Bangladesh",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "BD-5",
+                                                "latitude": "35.358816",
+                                                "longitude": "-81.932381"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1155,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "supplier_id": "1155",
+                                    "is_supplier_changes": true,
+                                    "supplier_by_admin": false
+                                },
+                                "matched_with": []
+                            },
+                            "secondary_suppliers": [],
+                            "match_status": {
+                                "match_percentage": "38",
+                                "match_status": null
+                            }
+                        }
+                    }
+                ],
+                "selected": {
+                    "templateChainNode_guid": "6a8d1dd67f7144fb",
+                    "componentTemplate_id": 157,
+                    "componentTemplate_guid": "746bc5a2d1ab8e0b",
+                    "componentTemplate_name": "Label-rPET",
+                    "componentTemplate_description": "Component template for Label",
+                    "componentTemplate_relation_type": "PERCENTAGE",
+                    "componentTemplate_icon": "https://storage.googleapis.com/cms-staging-storage/global/Label_svg_2025_01_29_T09_38_41_b13b20e003.192z",
+                    "componentType_id": 9,
+                    "componentType_name": "Label",
+                    "componentType_type": "RAW_MATERIAL_SPECIFIC",
+                    "rawMaterials": [
+                        {
+                            "rawMaterial_id": 20,
+                            "rawMaterial_name": "Recycled Polyester"
+                        }
+                    ],
+                    "supplier_name": "Label-rPET",
+                    "supplier": {
+                        "id": null,
+                        "name": "Label-rPET"
+                    },
+                    "match_score": 0.4362277340888977,
+                    "similarity_score": 0.4362277340888977,
+                    "match_source": "GREENSTORY_LIBRARY",
+                    "supplier_info": {
+                        "primary_supplier": {
+                            "selected": {
+                                "facility_details": [
+                                    {
+                                        "id": "1088",
+                                        "created_at": "2024-04-30 09:18:04.213270+00:00",
+                                        "modified_at": "2024-04-30 09:18:04.213270+00:00",
+                                        "name": "GMS Textiles",
+                                        "type_ids": "1",
+                                        "process": [
+                                            {
+                                                "id": "1",
+                                                "name": "Ginning"
+                                            },
+                                            {
+                                                "id": "3",
+                                                "name": "Fabric manufacturing (weaving or knitting)"
+                                            },
+                                            {
+                                                "id": "5",
+                                                "name": "Cultivation & Harvesting"
+                                            },
+                                            {
+                                                "id": "7",
+                                                "name": "Assembly (cut and sew)"
+                                            }
+                                        ],
+                                        "address": {
+                                            "city": "GMS Textiles",
+                                            "state": "5",
+                                            "country": "Bangladesh",
+                                            "postal_code": "123456",
+                                            "address_line_one": "Dummy",
+                                            "geo_code": "BD-5",
+                                            "latitude": "35.358816",
+                                            "longitude": "-81.932381"
+                                        },
+                                        "sustainability_source": null,
+                                        "active": "True",
+                                        "supplier_id": 1155,
+                                        "verify_status": "pending"
+                                    }
+                                ],
+                                "supplier_id": "1155",
+                                "is_supplier_changes": true,
+                                "supplier_by_admin": false
+                            },
+                            "matched_with": [
+                                {
+                                    "supplier_id": 1155,
+                                    "supplier_name": "GMS Textiles",
+                                    "facility_details": [
+                                        {
+                                            "id": "1088",
+                                            "created_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "modified_at": "2024-04-30 09:18:04.213270+00:00",
+                                            "name": "GMS Textiles",
+                                            "type_ids": "1",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                },
+                                                {
+                                                    "id": "3",
+                                                    "name": "Fabric manufacturing (weaving or knitting)"
+                                                },
+                                                {
+                                                    "id": "5",
+                                                    "name": "Cultivation & Harvesting"
+                                                },
+                                                {
+                                                    "id": "7",
+                                                    "name": "Assembly (cut and sew)"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "GMS Textiles",
+                                                "state": "5",
+                                                "country": "Bangladesh",
+                                                "postal_code": "123456",
+                                                "address_line_one": "Dummy",
+                                                "geo_code": "BD-5",
+                                                "latitude": "35.358816",
+                                                "longitude": "-81.932381"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1155,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "match_score": 0.9,
+                                    "rank": 1,
+                                    "match_source": "client_api",
+                                    "match_status": "CLIENT_LIBRARY",
+                                    "supplier_by_admin": false
+                                },
+                                {
+                                    "supplier_id": 1557,
+                                    "supplier_name": "MCI Farms",
+                                    "facility_details": [
+                                        {
+                                            "id": "1475",
+                                            "created_at": "2025-02-13 11:32:07.875416+00:00",
+                                            "modified_at": "2025-02-13 11:32:07.875416+00:00",
+                                            "name": "MCI Farms",
+                                            "type_ids": "3",
+                                            "process": [
+                                                {
+                                                    "id": "1",
+                                                    "name": "Ginning"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Saddiqabad",
+                                                "state": "PB",
+                                                "country": "Pakistan",
+                                                "postal_code": "0000000",
+                                                "address_line_one": "Rahim Yar Khan, Saddiqabad, Khan Pur\t\t\t\t\t\t\t\t\t\t",
+                                                "geo_code": "PK-PB",
+                                                "latitude": "28.42259",
+                                                "longitude": "70.310646"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 1557,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "match_score": 0.72,
+                                    "rank": 2,
+                                    "match_source": "client_api",
+                                    "match_status": "CLIENT_LIBRARY",
+                                    "supplier_by_admin": false
+                                },
+                                {
+                                    "supplier_id": 922,
+                                    "supplier_name": "IGM",
+                                    "facility_details": [
+                                        {
+                                            "id": "844",
+                                            "created_at": "2023-12-05 11:32:01.373990+00:00",
+                                            "modified_at": "2023-12-05 11:32:01.373990+00:00",
+                                            "name": "IGM",
+                                            "type_ids": "3",
+                                            "process": [
+                                                {
+                                                    "id": "36",
+                                                    "name": "Raw material production"
+                                                }
+                                            ],
+                                            "address": {
+                                                "city": "Sant' Elpidio",
+                                                "state": "FM",
+                                                "country": "Italy",
+                                                "postal_code": "999999",
+                                                "address_line_one": "Sant' Elpidio, Fermo, Italia",
+                                                "geo_code": "IT-FM",
+                                                "latitude": "42.2400688",
+                                                "longitude": "13.1809287"
+                                            },
+                                            "sustainability_source": null,
+                                            "active": "True",
+                                            "supplier_id": 922,
+                                            "verify_status": "pending"
+                                        }
+                                    ],
+                                    "match_score": 0.6666666666666667,
+                                    "rank": 3,
+                                    "match_source": "client_api",
+                                    "match_status": "CLIENT_LIBRARY",
+                                    "supplier_by_admin": false
+                                }
+                            ]
+                        },
+                        "secondary_suppliers": [],
+                        "match_status": {
+                            "match_percentage": "44",
+                            "match_status": "GREENSTORY_LIBRARY"
+                        }
+                    },
+                    "upstream": [
+                        {
+                            "templateChainNode_guid": "6a8d1dd67f7144fb",
+                            "component_template_id": "746bc5a2d1ab8e0b",
+                            "component_id": null,
+                            "process_technologies": [
+                                {
+                                    "process_technology_id": "82d63b809a6d7576",
+                                    "process_technology_name": "rPET Label production",
+                                    "process_technology_description": " It describes what the product actually is. In todays times, labels actually help in selling a garment.",
+                                    "process_technology_path": [
+                                        "746bc5a2d1ab8e0b"
+                                    ],
+                                    "process_technology_sequence_number": 1,
+                                    "level": 1,
+                                    "componentTemplate": {
+                                        "guid": "746bc5a2d1ab8e0b",
+                                        "name": "Label-rPET",
+                                        "componentType": {
+                                            "id": "9",
+                                            "name": "Label"
+                                        }
+                                    }
+                                },
+                                {
+                                    "process_technology_id": "2acfc81060801d9b",
+                                    "process_technology_name": "Flat Screen Printing - Pigment Paste",
+                                    "process_technology_description": "Process Technology for Flat Screen Printing",
+                                    "process_technology_path": [
+                                        "746bc5a2d1ab8e0b"
+                                    ],
+                                    "process_technology_sequence_number": 2,
+                                    "level": 1,
+                                    "componentTemplate": {
+                                        "guid": "746bc5a2d1ab8e0b",
+                                        "name": "Label-rPET",
+                                        "componentType": {
+                                            "id": "9",
+                                            "name": "Label"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "supplier_id": 1155
+                },
+                "match_status": {
+                    "match_status": "GREENSTORY_LIBRARY",
+                    "percentage": 0.4362
+                },
+                "comments": ""
+            }
+        ],
+        "product_variants_details": {
+            "variants": [
+                {
+                    "id": 0,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "L",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-L-Deep Black",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "L",
+                    "variation_attribute_colour": "Deep Black",
+                    "ai_sku": false
+                },
+                {
+                    "id": 1,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Sea Green",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "L",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-L-Deep Sea Green",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "L",
+                    "variation_attribute_colour": "Deep Sea Green",
+                    "ai_sku": false
+                },
+                {
+                    "id": 2,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "L",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-L-Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "L",
+                    "variation_attribute_colour": "Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 3,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Deep Sea Green",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "L",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-L-Deep Black,Deep Sea Green",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "L",
+                    "variation_attribute_colour": "Deep Black,Deep Sea Green",
+                    "ai_sku": false
+                },
+                {
+                    "id": 4,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "L",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-L-Deep Black,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "L",
+                    "variation_attribute_colour": "Deep Black,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 5,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Sea Green,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "L",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-L-Deep Sea Green,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "L",
+                    "variation_attribute_colour": "Deep Sea Green,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 6,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Deep Sea Green,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "L",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-L-Deep Black,Deep Sea Green,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "L",
+                    "variation_attribute_colour": "Deep Black,Deep Sea Green,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 7,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "M",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-M-Deep Black",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "M",
+                    "variation_attribute_colour": "Deep Black",
+                    "ai_sku": false
+                },
+                {
+                    "id": 8,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Sea Green",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "M",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-M-Deep Sea Green",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "M",
+                    "variation_attribute_colour": "Deep Sea Green",
+                    "ai_sku": false
+                },
+                {
+                    "id": 9,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "M",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-M-Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "M",
+                    "variation_attribute_colour": "Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 10,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Deep Sea Green",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "M",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-M-Deep Black,Deep Sea Green",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "M",
+                    "variation_attribute_colour": "Deep Black,Deep Sea Green",
+                    "ai_sku": false
+                },
+                {
+                    "id": 11,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "M",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-M-Deep Black,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "M",
+                    "variation_attribute_colour": "Deep Black,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 12,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Sea Green,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "M",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-M-Deep Sea Green,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "M",
+                    "variation_attribute_colour": "Deep Sea Green,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 13,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Deep Sea Green,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "M",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-M-Deep Black,Deep Sea Green,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "M",
+                    "variation_attribute_colour": "Deep Black,Deep Sea Green,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 14,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "S",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-S-Deep Black",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "S",
+                    "variation_attribute_colour": "Deep Black",
+                    "ai_sku": false
+                },
+                {
+                    "id": 15,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Sea Green",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "S",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-S-Deep Sea Green",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "S",
+                    "variation_attribute_colour": "Deep Sea Green",
+                    "ai_sku": false
+                },
+                {
+                    "id": 16,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "S",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-S-Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "S",
+                    "variation_attribute_colour": "Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 17,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Deep Sea Green",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "S",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-S-Deep Black,Deep Sea Green",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "S",
+                    "variation_attribute_colour": "Deep Black,Deep Sea Green",
+                    "ai_sku": false
+                },
+                {
+                    "id": 18,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "S",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-S-Deep Black,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "S",
+                    "variation_attribute_colour": "Deep Black,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 19,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Sea Green,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "S",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-S-Deep Sea Green,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "S",
+                    "variation_attribute_colour": "Deep Sea Green,Orange You Fancy",
+                    "ai_sku": false
+                },
+                {
+                    "id": 20,
+                    "name": "Womens T-shirt",
+                    "attributes": [
+                        {
+                            "attribute_value": "Deep Black,Deep Sea Green,Orange You Fancy",
+                            "attribute_name": "Colour",
+                            "attribute_id": 4
+                        },
+                        {
+                            "attribute_value": "S",
+                            "attribute_name": "Size",
+                            "attribute_id": 5
+                        }
+                    ],
+                    "sku": "AL2004-S-Deep Black,Deep Sea Green,Orange You Fancy",
+                    "weight": "0.20",
+                    "uom": "kg(s)",
+                    "variation_attribute_size": "S",
+                    "variation_attribute_colour": "Deep Black,Deep Sea Green,Orange You Fancy",
+                    "ai_sku": false
+                }
+            ],
+            "attributes": [
+                {
+                    "attribute_id": 4,
+                    "attribute_values": [
+                        "Deep Black",
+                        "Deep Sea Green",
+                        "Orange You Fancy"
+                    ]
+                },
+                {
+                    "attribute_id": 5,
+                    "attribute_values": [
+                        "L",
+                        "M",
+                        "S"
+                    ]
+                }
+            ]
+        }
+    },
+    "reason_of_failure": null
+}

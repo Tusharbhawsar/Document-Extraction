@@ -1,0 +1,998 @@
+{
+  "total": 110,
+  "subcategories": [
+    "Apron",
+    "Baby Socks",
+    "Back packs",
+    "Bag (Cotton Bag)",
+    "Barrel bag",
+    "Bathrobes",
+    "Beanie",
+    "Bedlinen",
+    "Blankets",
+    "Blouse",
+    "Board Shorts",
+    "Bodysuit",
+    "Boys Crew neck",
+    "Boys Racer",
+    "Bra",
+    "Bra - Padded ",
+    "Bucket Hat",
+    "Casual bottom",
+    "Coats",
+    "Cooler bag",
+    "Covers",
+    "Crewneck Full sleeve",
+    "Crewneck Half sleeve",
+    "Cross body bags",
+    "Culottes",
+    "Curtains",
+    "Denim Jean",
+    "Dresses",
+    "Duffle Bag",
+    "Dungarees",
+    "Duvets",
+    "Fabric ",
+    "Fiber",
+    "Fitted sheet",
+    "Fleece",
+    "Fleece Pullover",
+    "Full-Zip Fleece",
+    "Girls Crew neck",
+    "Gloves",
+    "Gymsac",
+    "Handbags",
+    "Headbands",
+    "Headwear (Cap)",
+    "Holdall Bag",
+    "Hoodies",
+    "Interlinning",
+    "Jackets",
+    "Jammer",
+    "Joggers",
+    "Jumpsuit ",
+    "Knitwear",
+    "Leather Bag",
+    "Leggings",
+    "Maxi",
+    "Men's Racer",
+    "Moulded hat",
+    "Neck warmer",
+    "Onesies",
+    "Others",
+    "Pants",
+    "Picnic Blanket",
+    "Playsuit",
+    "Pot Holder",
+    "Pouch bag",
+    "Racerback Tank",
+    "Rollers",
+    "Roman Blinds",
+    "Rompasuit",
+    "Rompers",
+    "Scarf",
+    "School/Book Bag",
+    "Shirts",
+    "Shorts",
+    "Shoulder bag",
+    "Shower Curtains",
+    "Skirt",
+    "Sleep set",
+    "Sleepsack",
+    "Socks",
+    "Sports Bra",
+    "Sports Shoes",
+    "Sports Socks",
+    "Stuff bag",
+    "Suitcase",
+    "Surfsuit - Girls",
+    "Surfsuit - Women",
+    "Sweaters",
+    "Sweatpants",
+    "Sweatshirt",
+    "Sweatskirt",
+    "Swimming Pants",
+    "Swimming Suit",
+    "T-Shirt",
+    "Table Linen",
+    "Tights",
+    "Tote Bag",
+    "Towels ",
+    "Trench Coat",
+    "Trousers-Knitted",
+    "Trousers-Woven",
+    "Tunic",
+    "Underwear",
+    "Utility bags",
+    "Vest ",
+    "Wallet",
+    "Washed Cotton (knit)",
+    "Winter boots",
+    "Womens Top",
+    "Yarn",
+    "Zebra Blinds"
+  ],
+  "prompt_format": "Apron, Baby Socks, Back packs, Bag (Cotton Bag), Barrel bag, Bathrobes, Beanie, Bedlinen, Blankets, Blouse, Board Shorts, Bodysuit, Boys Crew neck, Boys Racer, Bra, Bra - Padded , Bucket Hat, Casual bottom, Coats, Cooler bag, Covers, Crewneck Full sleeve, Crewneck Half sleeve, Cross body bags, Culottes, Curtains, Denim Jean, Dresses, Duffle Bag, Dungarees, Duvets, Fabric , Fiber, Fitted sheet, Fleece, Fleece Pullover, Full-Zip Fleece, Girls Crew neck, Gloves, Gymsac, Handbags, Headbands, Headwear (Cap), Holdall Bag, Hoodies, Interlinning, Jackets, Jammer, Joggers, Jumpsuit , Knitwear, Leather Bag, Leggings, Maxi, Men's Racer, Moulded hat, Neck warmer, Onesies, Others, Pants, Picnic Blanket, Playsuit, Pot Holder, Pouch bag, Racerback Tank, Rollers, Roman Blinds, Rompasuit, Rompers, Scarf, School/Book Bag, Shirts, Shorts, Shoulder bag, Shower Curtains, Skirt, Sleep set, Sleepsack, Socks, Sports Bra, Sports Shoes, Sports Socks, Stuff bag, Suitcase, Surfsuit - Girls, Surfsuit - Women, Sweaters, Sweatpants, Sweatshirt, Sweatskirt, Swimming Pants, Swimming Suit, T-Shirt, Table Linen, Tights, Tote Bag, Towels , Trench Coat, Trousers-Knitted, Trousers-Woven, Tunic, Underwear, Utility bags, Vest , Wallet, Washed Cotton (knit), Winter boots, Womens Top, Yarn, Zebra Blinds",
+  "raw_api_response": [
+    {
+      "category_id": 2,
+      "subcategory_id": 28,
+      "name": "Interlinning",
+      "description": " A layer of fabric placed between the outer fabric and lining of a garment to provide structure, support, or insulation.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 12,
+      "name": "Rompers",
+      "description": "A romper suit, usually shortened to romper, is\u00a0a one-piece or two-piece combination of shorts and a shirt. It is also known as a playsuit",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Rompers_svg_2023_11_30_T00_37_30_4072a401d7.145z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 15,
+      "name": "Coats",
+      "description": "A suit, lounge suit, or business suit is a set of clothes comprising a suit jacket and trousers of identical textiles worn with a collared dress shirt, necktie, and dress shoes.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/coats_svg_2023_11_30_T00_39_39_a0844f106e.667z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 65,
+      "name": "Bodysuit",
+      "description": " A form-fitting garment that covers the torso and crotch, often featuring snap closures at the crotch for easy dressing",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/bodysuit_svg_2023_11_30_T01_05_47_cc58f4715f.023z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 17,
+      "name": "Sweaters",
+      "description": "A warm piece of clothing with long sleeves, often made of wool, which you wear on the top half of your body.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/sweatshirt_svg_2023_11_30_T00_43_59_07c2f65084.799z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 3,
+      "name": "Shorts",
+      "description": " Garments worn on the lower body, typically covering the hips and thighs but not extending below the knees",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Shorts_svg_2023_11_30_T00_24_15_636b11dac9.655z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 13,
+      "name": "Underwear",
+      "description": "Worn beneath outer clothes, usually in direct contact with the skin, although they may comprise more than a single layer.\u00a0",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Underwear_svg_2023_11_30_T00_38_07_5387681b40.747z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 2,
+      "name": "Pants",
+      "description": "Trousers, slacks, or pants are an item of clothing worn from the waist to anywhere between the knees and the ankles, covering both legs separately.\u00a0",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Sweatpants_svg_2023_11_30_T00_23_33_64fc39877b.182z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 198,
+      "name": "Others",
+      "description": "This includes other than the listed products",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 7,
+      "name": "Socks",
+      "description": " Knitted or woven garments worn on the feet for warmth, comfort, and moisture absorption",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/socks_svg_2023_11_30_T00_32_39_db83960039.867z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 24,
+      "name": "Board Shorts",
+      "description": "Boardshorts are a type of swimwear and casual wear in the form of long loose-fitting shorts that are designed to be quick-drying and are generally made from strong and smooth polyester or nylon material.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Broad_shorts_png_2024_08_26_T10_35_45_55084d70bc.435z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 44,
+      "name": "Covers",
+      "description": " Protective or decorative fabric pieces used to cover and shield objects or furniture",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/duvets_svg_2023_11_30_T00_51_44_2f655ac37e.144z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 18,
+      "name": "Sleepsack",
+      "description": "Wearable blankets designed to keep your baby comfortably toasty during the night.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Sleep_Sacks_png_2024_08_26_T10_00_28_01585239bb.240z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 19,
+      "name": "Swimming Pants",
+      "description": "Swim pants, also known as swimming trunks, are a form of swimsuit - clothing worn specifically for swimming.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 129,
+      "name": "Bag (Cotton Bag)",
+      "description": " A bag made from cotton fabric, often used for shopping, carrying personal items, or as a reusable alternative to plastic bags",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 128,
+      "name": "Fitted sheet",
+      "description": " A sheet with elasticized edges that fits snugly over a mattress, ensuring a smooth and secure fit",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Bed_linen_svg_2023_11_28_T03_17_25_81e663f477.275z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 64,
+      "name": "Maxi",
+      "description": " Floor-length dresses with a loose, flowing silhouette, typically worn for formal or evening occasions",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/maxi_svg_2023_11_30_T01_05_12_0647db65c4.602z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 171,
+      "name": "Rompasuit",
+      "description": " A one-piece garment for infants or young children, combining the features of a romper and a bodysuit",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 75,
+      "name": "Fleece",
+      "description": " A soft, warm fabric made from synthetic fibers or wool, often used in outerwear and activewear",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 113,
+      "name": "Knitwear",
+      "description": " Garments made from knitted fabric, such as sweaters, cardigans, and scarves",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 53,
+      "name": "Tote Bag",
+      "description": "Tote Bag",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Tote_Bag_Others_png_2024_08_26_T07_38_23_ccf0cbb974.924z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 61,
+      "name": "Scarf",
+      "description": " A long, narrow piece of fabric worn around the neck for warmth, fashion, or protection",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Scarf_png_2024_08_26_T09_51_33_10885b70ae.318z",
+      "interm_product": false
+    },
+    {
+      "category_id": 8,
+      "subcategory_id": 124,
+      "name": "Sports Shoes",
+      "description": " Footwear designed for athletic activities, providing support, cushioning, and traction for optimal performance",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Sports_shoes_png_2024_08_26_T10_18_39_75f92f02a8.022z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 167,
+      "name": "Sweatskirt",
+      "description": " A skirt made from sweatshirt material, featuring an elastic waistband and a relaxed, sporty style",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Skirt_svg_2023_11_30_T01_10_16_ad6f28134f.506z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 14,
+      "name": "Joggers",
+      "description": "Joggers are\u00a0loose-fitting trousers, often with elastic around the bottom of the legs, worn for jogging or as casual clothing.\u00a0",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/joggers_svg_2023_11_30_T00_38_46_20566c7374.613z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 55,
+      "name": "Duffle Bag",
+      "description": "Duffle Bag",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Duffle_bag_png_2024_08_26_T08_09_52_cece41a324.078z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 8,
+      "name": "Leggings",
+      "description": "A piece of women's clothing that fits tightly over both legs from the waist to the feet, like a very thin pair of trousers.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Tights_svg_2023_11_30_T00_33_23_fb126b4e23.684z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 137,
+      "name": "Washed Cotton (knit)",
+      "description": " Knitted fabric made from cotton yarn that has been treated or washed for a soft, worn-in feel",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 9,
+      "name": "T-Shirt",
+      "description": "It is a short sleeved apparel with round/ V neckline which lacks a collar.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/T_shirt_svg_2023_11_30_T00_34_52_da712bc563.117z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 10,
+      "name": "Hoodies",
+      "description": "A type of casual jacket with a hood. Hoodies with zippers are generally referred to as zip-up hoodies, while a hoodie without a zipper may be described as a pullover hoodie.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/hoodies_svg_2023_11_30_T00_35_57_d68895a4dd.867z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 188,
+      "name": "Boys Racer",
+      "description": " A form-fitting, sleeveless top with a racerback design, typically worn by boys for athletic or casual wear",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 163,
+      "name": "Tights",
+      "description": " Close-fitting leg coverings made from stretchy fabric, typically worn by women for warmth, modesty, or fashion",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Tights_svg_2023_11_30_T01_08_08_7dea2ad172.459z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 150,
+      "name": "Picnic Blanket",
+      "description": " Large, portable blankets used for outdoor picnics, camping trips, or beach outings",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/picnic_blanket_png_2024_08_26_T09_42_50_eb076ca632.226z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 49,
+      "name": "Handbags",
+      "description": "Leather Handbags",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/hand_bag_svg_2023_11_30_T01_01_53_a1f065ba52.004z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 47,
+      "name": "Bedlinen",
+      "description": "Bedlinen",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Bed_linen_svg_2023_11_30_T01_01_12_ecfdc25c38.839z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 183,
+      "name": "Men's Racer",
+      "description": " A form-fitting, sleeveless top with a racerback design, typically worn by men for athletic or casual wear",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 10,
+      "subcategory_id": 191,
+      "name": "Fabric ",
+      "description": "Finished Fabric Componen",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Fabric_jpg_2024_02_26_T05_27_20_ef28aff69c.476z",
+      "interm_product": true
+    },
+    {
+      "category_id": 10,
+      "subcategory_id": 190,
+      "name": "Yarn",
+      "description": "Upstream",
+      "icon_url": "",
+      "interm_product": true
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 161,
+      "name": "Bra - Padded ",
+      "description": " A supportive undergarment with padded cups, designed to enhance and shape the bust",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Bra_padded_svg_2023_11_30_T01_06_56_7bc5ba77fe.176z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 22,
+      "name": "Sports Bra",
+      "description": "A bra that provides support to the breasts during physical exercise. Sturdier than typical bras, they minimize breast movement and alleviate discomfort. Many women wear sports bras to reduce pain and physical discomfort caused by breast movement during exercise",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Sports_Bra_png_2024_08_26_T10_17_12_0c2569d752.661z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 221,
+      "name": "Gymsac",
+      "description": "Lightweight and practical for carrying sports kit from home to the gym",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 224,
+      "name": "Pouch bag",
+      "description": "A small purse to carry essential",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 228,
+      "name": "Neck warmer",
+      "description": "a tube-shaped piece of fabric that is worn around the neck to keep warm",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 48,
+      "name": "Utility bags",
+      "description": "Utility bags",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Backpack_png_2024_08_26_T10_28_37_50b8895dfe.544z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 230,
+      "name": "Curtains",
+      "description": "Curtains",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 232,
+      "name": "Bucket Hat",
+      "description": "Bucket Hat",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 233,
+      "name": "Headbands",
+      "description": "Headbands",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 86,
+      "name": "Blouse",
+      "description": " A loose-fitting, often feminine garment worn on the upper body, typically featuring a collar and buttons",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 186,
+      "name": "Girls Crew neck",
+      "description": " A T-shirt or top with a round neckline, typically worn by girls or women",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 180,
+      "name": "Crewneck Half sleeve",
+      "description": " A T-shirt or top with a round neckline and short sleeves, typically worn by men",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 181,
+      "name": "Crewneck Full sleeve",
+      "description": " A T-shirt or top with a round neckline and full sleeves, typically worn by men or women",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 127,
+      "name": "Full-Zip Fleece",
+      "description": " A casual, zip-up garment made from fleece fabric, typically featuring long sleeves and a stand-up collar",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/cardigan_svg_2023_11_28_T03_16_51_9c25fdb5a7.272z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 105,
+      "name": "Denim Jean",
+      "description": " Trousers or pants made from denim fabric, typically featuring a zippered or buttoned fly and five-pocket styling",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/knitted_trouser_svg_2023_11_28_T03_21_22_f253269043.758z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 187,
+      "name": "Boys Crew neck",
+      "description": " A T-shirt or top with a round neckline, typically worn by boys or men",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 131,
+      "name": "Racerback Tank",
+      "description": " A sleeveless top featuring a racerback design, with straps converging between the shoulder blades",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Tank_svg_2023_11_28_T03_19_10_27aa0f0663.541z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 225,
+      "name": "Wallet",
+      "description": "A small purse to carry cash, debit etc.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 130,
+      "name": "Headwear (Cap)",
+      "description": " A head-covering garment with a brim, typically worn for sun protection or as a fashion accessory",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/headwear_cap_svg_2023_11_28_T03_18_10_db745618a1.792z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 45,
+      "name": "Blankets",
+      "description": " Large pieces of fabric used for covering and keeping warm while sleeping or resting",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/blanket_svg_2023_11_30_T01_00_16_d20a1c0268.890z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 178,
+      "name": "Leather Bag",
+      "description": " A bag made from leather material, known for its durability, longevity, and luxurious appearance",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/hand_bag_svg_2023_11_30_T01_15_22_f34d31afcd.772z",
+      "interm_product": false
+    },
+    {
+      "category_id": 10,
+      "subcategory_id": 193,
+      "name": "Fiber",
+      "description": "Fiber",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Fiber_png_2024_08_26_T08_17_44_2ea3fac054.053z",
+      "interm_product": true
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 185,
+      "name": "Surfsuit - Women",
+      "description": " A form-fitting, one-piece garment worn by women for surfing or other water sports",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Surf_suit_png_2024_08_26_T10_27_12_66de5c528c.580z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 132,
+      "name": "Onesies",
+      "description": " One-piece garments with long sleeves and legs, typically worn by infants or young children as sleepwear or casual attire",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Onesie_svg_2023_11_28_T03_19_46_bcc4cb5f59.991z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 125,
+      "name": "Fleece Pullover",
+      "description": " A casual, pullover garment made from fleece fabric, typically featuring long sleeves and a crew neckline",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/fleece_pullover_svg_2023_11_28_T03_12_50_8802f66e56.158z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 122,
+      "name": "Trousers-Woven",
+      "description": " Woven trousers or pants made from fabric with a tighter, more structured weave, often worn for formal or business attire",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/joggers_svg_2023_11_28_T03_11_08_e806be98b4.607z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 240,
+      "name": "Apron",
+      "description": "An apron is a garment worn over other clothing to cover the front of the body. ",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 52,
+      "name": "School/Book Bag",
+      "description": " A bag designed for carrying books, supplies, and personal items to and from school",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/School_Bag_png_2024_08_26_T09_53_11_89108f64a5.041z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 114,
+      "name": "Trousers-Knitted",
+      "description": " Woven trousers or pants made from fabric with a tighter, more structured weave, often worn for formal or business attire",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 104,
+      "name": "Vest ",
+      "description": " A sleeveless garment worn over other clothing for warmth, fashion, or functionality",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Vest_svg_2023_11_28_T03_20_42_de29178d43.007z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 85,
+      "name": "Dresses",
+      "description": " Floor-length dresses with a loose, flowing silhouette, typically worn for formal or evening occasions",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/dresse_svg_2023_11_30_T00_59_30_bfe0de3e47.536z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 78,
+      "name": "Womens Top",
+      "description": " A garment worn on the upper body by women, typically featuring a variety of styles, necklines, and sleeve lengths",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 72,
+      "name": "Playsuit",
+      "description": " A one-piece garment with shorts or trousers, typically worn by infants or young children for play",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/jumpsuit_svg_2023_11_30_T00_55_59_58a3286788.623z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 71,
+      "name": "Sweatshirt",
+      "description": " A casual, pullover garment made from sweatshirt fabric, typically featuring long sleeves and a crew neckline",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/sweatshirt_svg_2023_11_30_T00_54_46_d9e6bf0fd7.426z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 67,
+      "name": "Sweatpants",
+      "description": " Loose-fitting, casual pants made from soft, comfortable fabric, typically worn for lounging, exercising, or casual wear",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Sweatpants_svg_2023_11_30_T00_52_36_9c65675012.377z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 63,
+      "name": "Tunic",
+      "description": " A loose-fitting, thigh-length garment worn over pants or leggings, often featuring a flowy silhouette",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Tunics_svg_2023_11_30_T01_04_27_546e232a4b.604z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 182,
+      "name": "Jammer",
+      "description": " Tight-fitting swim shorts worn by male swimmers for streamlined performance in the water",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Swim_Shorts_png_2024_08_26_T06_01_31_19430e0d0c.635z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 60,
+      "name": "Skirt",
+      "description": " A garment worn on the lower body, typically consisting of a waistband and fabric that hangs down freely from the hips",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Skirt_svg_2023_11_30_T01_03_48_8195a5e9fa.104z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 59,
+      "name": "Jumpsuit ",
+      "description": " A one-piece garment that combines a top and bottom in a single piece, often featuring a fitted or tailored bodice and pants",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/jumpsuit_svg_2023_11_30_T01_03_06_486c7b6f25.636z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 218,
+      "name": "Back packs",
+      "description": "A large bag used to carry things on your back, used especially by people who go camping or walking",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 81,
+      "name": "Gloves",
+      "description": " Hand coverings worn for warmth, protection, or fashion, typically covering the fingers and hands",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/gloves_svg_2023_11_30_T00_57_53_12202a78fa.608z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 213,
+      "name": "Sports Socks",
+      "description": "Sports socks are specially designed to enhance performance and comfort during physical activities such as a trip to the gym or a tennis match with friends.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Baby_socks_png_2024_08_26_T05_52_10_4f11cdb25e.496z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 16,
+      "name": "Swimming Suit",
+      "description": "A swimsuit is an item of clothing designed to be worn by people engaging in a water-based activity or water sports, such as swimming, diving and surfing, or sun-orientated activities, such as sun bathing.\u00a0",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Swimming_suit_png_2024_08_26_T07_34_43_ba2fb8f9a9.783z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 40,
+      "name": "Towels ",
+      "description": " Absorbent fabric pieces used for drying the body after bathing or showering",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Towels_svg_2023_11_30_T00_49_21_bfaef876b1.262z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 162,
+      "name": "Sleep set",
+      "description": " Coordinating sleepwear garments sold together as a set, typically including a top and bottom",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Pyjamas_svg_2023_11_30_T01_07_30_ce2e1ff37c.976z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 219,
+      "name": "Cross body bags",
+      "description": "It is a bag that can be worn across the body, with the strap over the shoulder and the bag on the opposite side",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 214,
+      "name": "Baby Socks",
+      "description": "Baby socks are essential little garments designed to keep your little one\u2019s feet cosy, comfortable, and protected.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Baby_socks_png_2024_08_26_T05_42_03_87ba6c2a57.575z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 106,
+      "name": "Casual bottom",
+      "description": " Informal trousers, shorts, or skirts worn on the lower body for everyday activities or leisure",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Casual_Bottoms_png_2024_08_26_T07_45_16_44d4780b40.741z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 87,
+      "name": "Culottes",
+      "description": " Loose-fitting, knee-length trousers that resemble a skirt, often worn by women for comfort and modesty",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Culottes_png_2024_08_26_T08_08_40_772e792c83.549z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 1,
+      "name": "Shirts",
+      "description": "A garment for the upper part of the body usually with a collar, sleeves, a front opening, and a tail long enough to be tucked inside pants or a skirt.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Shirt_png_2024_08_26_T09_57_45_a61321481b.806z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 76,
+      "name": "Shower Curtains",
+      "description": " Water-resistant curtains used to enclose a shower area and prevent water from splashing onto the bathroom floor",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Shower_curtain_png_2024_08_26_T09_58_55_9552f128b9.025z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 184,
+      "name": "Surfsuit - Girls",
+      "description": " A form-fitting, one-piece garment worn by girls for surfing or other water sports",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Surf_suit_png_2024_08_26_T10_27_44_797c37d10b.309z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 160,
+      "name": "Bra",
+      "description": " A supportive undergarment worn by women to support and shape the bust, typically featuring cups, straps, and closures",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Bra_svg_2023_11_30_T01_06_23_95a7e61ca2.859z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 197,
+      "name": "Winter boots",
+      "description": " Example: Winter Gommino shoes combine the iconic design elements of Tod's footwear with features tailored for colder climates, making them a fashionable and practical choice for winter wear.",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Winter_gommino_png_2024_08_26_T10_46_34_160485abb1.012z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 77,
+      "name": "Table Linen",
+      "description": " Fabric items such as tablecloths, napkins, and placemats used for decorating and protecting dining tables",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Table_Linen_png_2024_08_26_T07_35_55_b20d15cfce.259z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 80,
+      "name": "Trench Coat",
+      "description": " A long, waterproof coat with a belt and deep pockets, traditionally worn by military personnel and civilians in rainy or inclement weather",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Trench_coat_svg_2023_11_30_T00_57_11_bbf25d59de.891z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 69,
+      "name": "Bathrobes",
+      "description": " Long, loose-fitting robes worn after bathing or showering, typically made from soft, absorbent fabric for comfort and warmth",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Bathrobe_svg_2023_11_30_T00_54_00_d97e4ea4b1.843z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 43,
+      "name": "Duvets",
+      "description": " Soft, flat bags filled with down, feathers, or synthetic fibers, used as a warm covering on a bed",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/duvets_svg_2023_11_30_T00_51_02_874ca4cdcd.811z",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 5,
+      "name": "Jackets",
+      "description": "A jacket is a garment for the upper body, usually extending below the hips. A jacket typically has sleeves, and fastens in the front or slightly on the side. A jacket is generally lighter, tighter-fitting, and less insulating than a coat, which is outerwear",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/Jacket_svg_2023_11_30_T00_26_06_f0e4b3eb51.155z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 222,
+      "name": "Holdall Bag",
+      "description": "a large bag made of strong cloth or soft leather, used when you are travelling for carrying clothes, etc.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 223,
+      "name": "Suitcase",
+      "description": "a box with a handle that you use for carrying your clothes, etc. in when you are travelling",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 226,
+      "name": "Barrel bag",
+      "description": "A barrel bag has a rigid structure and is long with circular ends which makes the bag a cylindrical shape. Handles tend to be short for carrying by hand.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 227,
+      "name": "Stuff bag",
+      "description": "A stuff sack is a type of drawstring bag usually used for storing camping items. Sleeping bags are commonly stuffed into the bag rather than rolled or folded. ",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 83,
+      "name": "Beanie",
+      "description": " A close-fitting, knitted cap worn on the head for warmth, typically made from wool or other insulating materials",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/beanie_svg_2023_11_30_T00_58_38_942e408f10.140z",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 231,
+      "name": "Shoulder bag",
+      "description": "Shoulder bag: a type of bag that you carry over one shoulder with a long strap",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 234,
+      "name": "Moulded hat",
+      "description": "A molded hat is a hat that is made from a single piece of material, often with no seams",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 7,
+      "subcategory_id": 236,
+      "name": "Cooler bag",
+      "description": "A cooler bag is a portable, space saving solution for keeping your drinks and food cold and fresh.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 3,
+      "subcategory_id": 173,
+      "name": "Dungarees",
+      "description": " Loose-fitting trousers with a bib front and shoulder straps, typically made from denim fabric and worn for casual or workwear",
+      "icon_url": "https://storage.googleapis.com/cms-staging-storage/global/dungarees_svg_2023_11_30_T01_13_22_f6dbb78781.056z",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 237,
+      "name": "Rollers",
+      "description": "Roller curtains, also known as roller blinds, are a type of window covering that consists of a single piece of fabric wrapped around a cylindrical tube (roller). They are designed to be rolled up or down using a spring mechanism, chain pulley, or motorized system.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 238,
+      "name": "Roman Blinds",
+      "description": "Roman Blinds are elegant window coverings made from fabric that fold into neat, horizontal pleats when raised. Unlike roller blinds, which roll up completely, Roman curtains create soft, cascading folds, adding a sophisticated touch to any space.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 239,
+      "name": "Zebra Blinds",
+      "description": "Zebra Blinds are modern window coverings made from alternating sheer and opaque fabric stripes. They provide a stylish and functional way to control light and privacy by adjusting the alignment of the fabric layers.",
+      "icon_url": "",
+      "interm_product": false
+    },
+    {
+      "category_id": 5,
+      "subcategory_id": 241,
+      "name": "Pot Holder",
+      "description": "Pot Holder",
+      "icon_url": "",
+      "interm_product": false
+    }
+  ]
+}

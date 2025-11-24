@@ -1,0 +1,41 @@
+{
+
+"AI": {
+        "selected": [
+            {
+                "component_code": "262",
+                "component_name": "80% Cotton",
+                "component_type": "Fabric",
+                "component_composition": "80% Cotton",
+                "process_technologies": [
+                    "Conventional Cotton Cultivation",
+                    "Ginning - conventional cotton",
+                    "Ring Spinning - For Knitting",
+                    "Circular Knitting",
+                    "100% Cotton_Knit_Reactive Dyeing_Light Shade",
+                    "Softener Finishing for knitting",
+                    "Compacting",
+                    "Fabric Cutting"
+                ],
+                "category_name": "apparels",
+                "sub_category_name": "Hoodies"
+            },
+            {
+                "component_code": "100239",
+                "component_name": "Tear Out Pearlized Fabric",
+                "component_type": "Fabric",
+                "component_composition": "70% Cotton, 20% Polyester, 10% Viscose",
+                "process_technologies": [
+                    "Ring Spinning - For Weaving",
+                    "Airjet weaving",
+                    "Fabric Dyeing - Polyester (Woven)",
+                    "Softener Finishing - Weaving",
+                    "Fabric Cutting"
+                ],
+                "category_name": "apparels",
+                "sub_category_name": "Hoodies"
+            }
+        ]
+    }
+    
+}
