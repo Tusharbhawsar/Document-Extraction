@@ -252,13 +252,7 @@ def find_process_technology_paths(one_tree: Dict[str, Any], technology_names: Li
     Robust stage/technology detection + a fallback 'seed path' from tree metadata
     to avoid empty paths when technologies sit at the root.
     """
-    # def _norm(s: Optional[str]) -> Optional[str]:
-    #     if not s or not isinstance(s, str):
-    #         return None
-    #     # return normalize_name(s) or None
-    #     return SAFE_NORM(s) or None
-
-    # wanted = {_norm(n) for n in technology_names if _norm(n)}
+   
     def _norm(s: Optional[str]) -> Optional[str]:
         if not s or not isinstance(s, str):
             return None
@@ -270,40 +264,7 @@ def find_process_technology_paths(one_tree: Dict[str, Any], technology_names: Li
 
     results: List[Dict[str, Any]] = []
 
-    # ---- seed a fallback path from tree metadata (used when no stage ancestors) ----
-    # seed_path: List[str] = []
     
-    # for meta_key in ("templateChainNode_guid", "component_template_id","component_id", "extracted_guid", "process_id"):
-    #     v = one_tree.get(meta_key)
-    #     if isinstance(v, str) and v.strip():
-    #         seed_path.append(v.strip())
-
-    # seed_path: List[str] = []
-
-    # # Prefer root stage guid if available
-    # root_stage = (((one_tree.get("api_response") or {}).get("result") or {}).get("child_stage") or {})
-    # root_guid = root_stage.get("guid")
-    
-    
-    
-    # seed_path: List[str] = []
-
-    # root_stage = (((one_tree.get("api_response") or {}).get("result") or {}).get("child_stage") or {})
-    # root_guid = (root_stage.get("guid") or "").strip()
-    # pid = (one_tree.get("process_id") or "").strip()
-
-    # if pid:
-    #     seed_path.append(pid)
-    # if root_guid and root_guid not in seed_path:
-    #     seed_path.append(root_guid)
-
-    # if isinstance(root_guid, str) and root_guid.strip():
-    #     seed_path.append(root_guid.strip())
-    # else:
-    #     # fallback to process_id so root-level techs don't get empty path
-    #     pid = one_tree.get("process_id")
-    #     if isinstance(pid, str) and pid.strip():
-    #         seed_path.append(pid.strip())
     seed_path: List[str] = []
 
     root_stage = (((one_tree.get("api_response") or {}).get("result") or {}).get("child_stage") or {})
